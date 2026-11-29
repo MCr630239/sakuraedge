@@ -1,10 +1,10 @@
 {
-  "version": "0.20.90",
-  "url": "https://aka.doubaocdn.com/s/elEKYdddlF",
-  "size": 105398713,
+  "version": "0.20.91",
+  "url": "https://aka.doubaocdn.com/s/IakD5Hcmw6",
+  "size": 105399748,
   "channel": "stable",
-  "notes": "新增帮助面板（? / F1 / 顶栏）四组快捷键一次列全；检查单可直接导出 OBJ；资源包 README 附导出参数与偏离项；修换贴图后新加附加件/元素发黑（材质挂在已释放的旧纹理上）与绘制标脏写到旧对象的问题。",
+  "notes": "检查单新增 UV 一节（每组实测 u/v 范围，V 越界点名）；修导出 OBJ 不跟随「翻转V / 横向重复」导致画面与游戏不一致；修 UV 自检把 U 重复铺误判为越界。",
   "deltas": [],
-  "note": "0.20.90 帮助面板 + 旧纹理引用修复",
-  "md5": "c9e3f7c03519ae29e0df9b5418ac469d"
+  "note": "0.20.91 UV 检查与导出一致性",
+  "md5": "19b4bcaac171faa99cd026c31bf0f0af"
 }
