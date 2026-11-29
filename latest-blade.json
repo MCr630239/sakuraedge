@@ -1,9 +1,9 @@
 {
-  "version": "0.20.64",
-  "url": "https://aka.doubaocdn.com/s/wswssaG3k6",
-  "size": 105363350,
+  "version": "0.20.65",
+  "url": "https://aka.doubaocdn.com/s/IJifF4iaDK",
+  "size": 105364158,
   "channel": "stable",
-  "notes": "新建工程默认即原版比例：镡 14.44 / 10.08 / 9.7、柄 74.5 / 6.31；修 DEFAULT_ALL 二次覆盖把新默认盖回旧值；镡厚与柄半径滑杆上限放开。",
+  "notes": "修「有新版本却提示已是最新」：内嵌 CDN 清单还是 0.20.0，GitHub 镜像一挂就拿它当结论，现在内嵌清单跟每版一起换；只拿到比当前更旧的快照时直接报失败并说明原因；更新安装脚本按 exe 目录等进程、按目录里的 exe 启动。",
   "deltas": [],
-  "note": "默认比例回到原版 1:1"
+  "note": "更新源自检对齐"
 }
