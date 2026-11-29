@@ -1,10 +1,10 @@
 {
-  "version": "0.20.96",
-  "url": "https://aka.doubaocdn.com/s/mJrsRTSqNc",
-  "size": 105413336,
+  "version": "0.20.97",
+  "url": "https://aka.doubaocdn.com/s/GUyLQGKc8V",
+  "size": 105418995,
   "channel": "stable",
-  "notes": "检查单新增「与原件比对」：长度/高度/厚度和内置原版刀逐个比，超 10% 标警告；整刀模式给「按长度对齐原版」一键缩放。修整刀模式下偏离原版列出无效还原按钮、三个弹层互相叠放。",
+  "notes": "新增「导出预设/导入预设」（.bfp.json，换电脑不丢）；资源包附带 刀名.preview.png 成品预览图。修导入预设参数不再放行 NaN/越界值、参数兜底函数重名导致 NaN 兜底失效、设置页按钮被裁。",
   "deltas": [],
-  "note": "0.20.96 与原件比对",
-  "md5": "15f0cd8f979db9fce053e9de99b52cda"
+  "note": "0.20.97 预设导入导出 + 预览图",
+  "md5": "5cbc3d61f7cb271fbb54a7e7b628814c"
 }
