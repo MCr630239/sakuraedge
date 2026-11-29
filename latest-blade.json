@@ -1,9 +1,9 @@
 {
-  "version": "0.20.63",
-  "url": "https://aka.doubaocdn.com/s/vj8mdpU4jx",
-  "size": 105361665,
+  "version": "0.20.64",
+  "url": "https://aka.doubaocdn.com/s/wswssaG3k6",
+  "size": 105363350,
   "channel": "stable",
-  "notes": "修「只改贴图不提示保存」：画笔/填充/橡皮/贴图撤销现在都会标记未保存，退出和自动更新前照常提醒；附属包版号缺省 1.0.0 不再写 undefined；附属包弹窗与演示脚本空指针加固。",
+  "notes": "新建工程默认即原版比例：镡 14.44 / 10.08 / 9.7、柄 74.5 / 6.31；修 DEFAULT_ALL 二次覆盖把新默认盖回旧值；镡厚与柄半径滑杆上限放开。",
   "deltas": [],
-  "note": "贴图改动标记未保存 + 空指针加固"
+  "note": "默认比例回到原版 1:1"
 }
