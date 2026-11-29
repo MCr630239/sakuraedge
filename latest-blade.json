@@ -1,10 +1,10 @@
 {
-  "version": "0.20.91",
-  "url": "https://aka.doubaocdn.com/s/IakD5Hcmw6",
-  "size": 105399748,
+  "version": "0.20.92",
+  "url": "https://aka.doubaocdn.com/s/MLUKgw7vlo",
+  "size": 105403410,
   "channel": "stable",
-  "notes": "检查单新增 UV 一节（每组实测 u/v 范围，V 越界点名）；修导出 OBJ 不跟随「翻转V / 横向重复」导致画面与游戏不一致；修 UV 自检把 U 重复铺误判为越界。",
+  "notes": "参数框支持算式（253*1.15 直接回车）；设置新增「改刀身长度时等比缩放」（按基准快照算，拉长拉短可精确复原）；导出资源包附带同名 .bfm.json 工程留档。",
   "deltas": [],
-  "note": "0.20.91 UV 检查与导出一致性",
-  "md5": "19b4bcaac171faa99cd026c31bf0f0af"
+  "note": "0.20.92 算式输入 + 长度等比缩放 + 工程留档",
+  "md5": "ff5cf489de5e7905d98649cf1d7089ed"
 }
