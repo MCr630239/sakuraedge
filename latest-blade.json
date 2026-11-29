@@ -1,10 +1,10 @@
 {
   "version": "0.20.95",
-  "url": "https://aka.doubaocdn.com/s/Y1jCrxdgbs",
-  "size": 105410779,
+  "url": "https://aka.doubaocdn.com/s/0YDeOCdDGv",
+  "size": 105410780,
   "channel": "stable",
   "notes": "修拖入 PNG 换贴图不标脏（关窗口会丢图）、换图后撤销会退回上一张图；拖笔刷新按帧合并、不再每笔重建纹理，1024×2048 贴图下移动开销 54ms→约 1ms；贴图尺寸提示跟随实际分辨率。",
   "deltas": [],
   "note": "0.20.95 换图标脏修复 + 拖笔提速",
-  "md5": "7b481be15d2ad25cc17d72ddce4734c2"
+  "md5": "f160ad0726612bc3df8512117d2e5f4e"
 }
