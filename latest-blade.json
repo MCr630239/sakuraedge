@@ -1,9 +1,9 @@
 {
-  "version": "0.20.84",
-  "url": "https://aka.doubaocdn.com/s/TV31IqZIIe",
-  "size": 105385222,
+  "version": "0.20.85",
+  "url": "https://aka.doubaocdn.com/s/pZomKi1KGL",
+  "size": 105387137,
   "channel": "stable",
-  "notes": "修更新检查会把安装包当清单拉整包的问题：清单请求加了 512KB 上限，cdn-manifest 改存「清单 JSON 的 CDN 地址」，国内直连自家 CDN 几百字节秒回；老配置里的 zip 直链源会自动回退到内置镜像。另含 0.20.83 的拖放导入（.png/.obj/.bfm.json）、顶栏搜索真正可用、参数分组折叠、打开上次导出位置。",
+  "notes": "检查更新改成各源并发问一遍、取版本最高的那份——以前按顺序试，撞上缓存落后的镜像就收手，后面的 raw 没机会报最新版。另含 0.20.84 的清单请求 512KB 上限 / cdn-manifest 改存清单 JSON 地址，以及 0.20.83 的拖放导入、顶栏搜索、参数分组折叠、打开上次导出位置。",
   "deltas": [],
-  "note": "0.20.84 更新链修复 + 0.20.83 功能"
+  "note": "0.20.85 多源并发取最高版本"
 }
