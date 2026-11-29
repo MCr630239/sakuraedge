@@ -1,10 +1,10 @@
 {
-  "version": "0.20.97",
-  "url": "https://aka.doubaocdn.com/s/GUyLQGKc8V",
-  "size": 105418995,
+  "version": "0.20.98",
+  "url": "https://aka.doubaocdn.com/s/BEdjuaIbCT",
+  "size": 105422367,
   "channel": "stable",
-  "notes": "新增「导出预设/导入预设」（.bfp.json，换电脑不丢）；资源包附带 刀名.preview.png 成品预览图。修导入预设参数不再放行 NaN/越界值、参数兜底函数重名导致 NaN 兜底失效、设置页按钮被裁。",
+  "notes": "附属包 jar 自带模组图标（icon.png + logoFile），生成前可在弹层预览；修刀名带引号/换行导致 mods.toml 语法损坏、贴图撤销首次不可用且每次退两步、启动与换图白记撤销位；成品图/图标按场景版本缓存。",
   "deltas": [],
-  "note": "0.20.97 预设导入导出 + 预览图",
-  "md5": "5cbc3d61f7cb271fbb54a7e7b628814c"
+  "note": "0.20.98 jar 模组图标 + 贴图撤销修正",
+  "md5": "11663bc3ef3867ea888fe3e017df8a58"
 }
