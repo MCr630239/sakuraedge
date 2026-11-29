@@ -1,10 +1,10 @@
 {
-  "version": "0.20.92",
-  "url": "https://aka.doubaocdn.com/s/MLUKgw7vlo",
-  "size": 105403410,
+  "version": "0.20.93",
+  "url": "https://aka.doubaocdn.com/s/9lUC2ooNWH",
+  "size": 105405461,
   "channel": "stable",
-  "notes": "参数框支持算式（253*1.15 直接回车）；设置新增「改刀身长度时等比缩放」（按基准快照算，拉长拉短可精确复原）；导出资源包附带同名 .bfm.json 工程留档。",
+  "notes": "新增操作历史面板（H）：最近 80 步逐条列出，带 len / 附加件数 / 偏离项数，点一步直接跳回；检查单加「导出资源包」；修新建或打开工程后撤销栈没清导致 Ctrl+Z 跳回上一把刀。",
   "deltas": [],
-  "note": "0.20.92 算式输入 + 长度等比缩放 + 工程留档",
-  "md5": "ff5cf489de5e7905d98649cf1d7089ed"
+  "note": "0.20.93 操作历史面板",
+  "md5": "940d4bc95320bb1617a76166fa5d6660"
 }
