@@ -1,9 +1,9 @@
 {
-  "version": "0.20.62",
-  "url": "https://aka.doubaocdn.com/s/ZXEfKPuYkI",
-  "size": 105361375,
+  "version": "0.20.63",
+  "url": "https://aka.doubaocdn.com/s/vj8mdpU4jx",
+  "size": 105361665,
   "channel": "stable",
-  "notes": "修更新检查：PREFER_FULL_UPDATE 写在函数里导致所有更新源都报未定义；更新源扩到 7 条（CDN 快照 → ghfast → gh-proxy → ghproxy → gitmirror → jsdelivr ×2 → raw）。另含鞘/镡/柄全部换原版几何、添加元素接入贴图、形状面板清理。",
+  "notes": "修「只改贴图不提示保存」：画笔/填充/橡皮/贴图撤销现在都会标记未保存，退出和自动更新前照常提醒；附属包版号缺省 1.0.0 不再写 undefined；附属包弹窗与演示脚本空指针加固。",
   "deltas": [],
-  "note": "更新器修复 + 原版几何"
+  "note": "贴图改动标记未保存 + 空指针加固"
 }
