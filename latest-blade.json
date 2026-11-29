@@ -1,9 +1,9 @@
 {
-  "version": "0.20.54",
-  "url": "https://aka.doubaocdn.com/s/7PuWT7jzg9",
-  "size": 105352498,
+  "version": "0.20.61",
+  "url": "https://aka.doubaocdn.com/s/Frn7RmjKsz",
+  "size": 105360682,
   "channel": "stable",
-  "notes": "刀身 UV 根因修复：贴图 flipY 写反导致 v 上下翻转（刀身采到顶部橙褐区）；改为与原版 WavefrontObject 的 vt.v=1-v 一致的 flipY=true。刀身 UV 按原版 obj 实测：u 沿刀长 1 次（0.975→0.025），v 三档 0.475 脊 / 0.375 棱 / 0.275 口。取样带、参考线、预览条、接缝检查统一改到 y134~186；新增 1:1 原像素显示与「原图」对照开关。",
+  "notes": "刀身/鞘/镡/柄四个部件全部对齐原版：刀身 UV 按原版 obj 实测（u 1 次、v 三档 0.475 脊 / 0.375 棱 / 0.275 口）；鞘换原版 sheath 组 76 面、镡换原版 64 面、柄换原版 16 面八棱棒，随刀长/弯度/粗细自适应。添加元素接入当前贴图（方块六面箱式 UV），形状面板已清掉失效参数。",
   "deltas": [],
-  "note": "UV 按原版岛屿摆位"
+  "note": "鞘/镡/柄＝原版几何"
 }
