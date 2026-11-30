@@ -1,10 +1,10 @@
 {
-  "version": "0.20.108",
-  "url": "https://aka.doubaocdn.com/s/15wJSZCAgQ",
-  "size": 105457042,
+  "version": "0.20.109",
+  "url": "https://aka.doubaocdn.com/s/gd1Zyu64aa",
+  "size": 105458925,
   "channel": "stable",
-  "notes": "附属包可带自定义 SA 光壳（覆盖原版 creeper_armor，README 写明）；附属包预览显示文件名、条目数随勾选实时变；修多把中文名刀生成同名 jar 互相覆盖（刀 ID 按名字算短后缀、文件名带 ID）；修「导出到樱刃工坊」的 .ses 被错记进最近工程；对话框记住上次文件夹。",
+  "notes": "修刀名带空格时导出 OBJ 在 Blender 里材质断链（文件名统一去空白）；修保存/导出失败时界面无反应（现在写清磁盘满/无权限/被占用）；修刀 ID 无长度约束（数字开头补 b、超 32 字符截断，三处统一）；优化附属包预览 121ms→1ms。",
   "deltas": [],
-  "note": "0.20.108 附属包带光壳 + 多刀不互相覆盖",
-  "md5": "128829c4cc216295eb78def6db0873e4"
+  "note": "0.20.109 查 bug：导出材质断链 / 保存失败静默 / 刀 ID 规整",
+  "md5": "aed9d37047490750f215772dec2f169b"
 }
