@@ -1,10 +1,10 @@
 {
-  "version": "0.20.98",
-  "url": "https://aka.doubaocdn.com/s/BEdjuaIbCT",
-  "size": 105422367,
+  "version": "0.20.99",
+  "url": "https://aka.doubaocdn.com/s/Hu0TGTMnln",
+  "size": 105426157,
   "channel": "stable",
-  "notes": "附属包 jar 自带模组图标（icon.png + logoFile），生成前可在弹层预览；修刀名带引号/换行导致 mods.toml 语法损坏、贴图撤销首次不可用且每次退两步、启动与换图白记撤销位；成品图/图标按场景版本缓存。",
+  "notes": "附属包弹层实时显示包内容（文件数/面数/贴图尺寸）并即时校验模组 ID；自定义 SA 光壳贴图随资源包导出为 .fx.png，检查单新增光壳状态；修同工程重复导入叠两份重合模型、光壳贴图不随包导出；贴图编码缓存。",
   "deltas": [],
-  "note": "0.20.98 jar 模组图标 + 贴图撤销修正",
-  "md5": "11663bc3ef3867ea888fe3e017df8a58"
+  "note": "0.20.99 包内容清单 + 光壳导出",
+  "md5": "b744a788ce689b44834434c616af998c"
 }
