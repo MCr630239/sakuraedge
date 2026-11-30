@@ -1,10 +1,10 @@
 {
-  "version": "0.20.104",
-  "url": "https://aka.doubaocdn.com/s/Ad1OQDnogD",
-  "size": 105442515,
+  "version": "0.20.105",
+  "url": "https://aka.doubaocdn.com/s/1aW0uzoFH8",
+  "size": 105445100,
   "channel": "stable",
-  "notes": "新增画笔不透明度与整图左右/上下翻转；修画一笔松手全量重建几何（1024×2048 下 443ms→117ms）、贴图面板每帧编码 PNG 导致拖笔掉帧（改 canvas 直接搬像素）；工具区重排。",
+  "notes": "附属包新增「存到 mods」（记住目录、Shift 重选、同名旧 jar 先删）、贴图新增「存 PNG」；修资源包 obj 的 mtllib/map_Kd 与落盘文件名不一致（刀名带 / : * 等字符时材质贴图断链）；修高分辨率下取样带说明仍写原版坐标。",
   "deltas": [],
-  "note": "0.20.104 不透明度 + 整图翻转 + 绘制性能",
-  "md5": "e7d96bc3bd42df33aa845c3f88bf1493"
+  "note": "0.20.105 一键存到 mods + 材质链接修复",
+  "md5": "00d701f8e3f5f21054ef52a3367d5d0d"
 }
