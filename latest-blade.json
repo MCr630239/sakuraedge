@@ -1,10 +1,10 @@
 {
-  "version": "0.20.105",
-  "url": "https://aka.doubaocdn.com/s/1aW0uzoFH8",
-  "size": 105445100,
+  "version": "0.20.106",
+  "url": "https://aka.doubaocdn.com/s/kP9ji0P2SS",
+  "size": 105447994,
   "channel": "stable",
-  "notes": "附属包新增「存到 mods」（记住目录、Shift 重选、同名旧 jar 先删）、贴图新增「存 PNG」；修资源包 obj 的 mtllib/map_Kd 与落盘文件名不一致（刀名带 / : * 等字符时材质贴图断链）；修高分辨率下取样带说明仍写原版坐标。",
+  "notes": "导入 OBJ 后会说明识别成了哪些部件、各自多少面，没带 UV 也会提示；修 tab 分隔/带缩进的 OBJ 导入后是空刀；解析按顶点+UV 复用，面不变、顶点降到约 1/3。",
   "deltas": [],
-  "note": "0.20.105 一键存到 mods + 材质链接修复",
-  "md5": "00d701f8e3f5f21054ef52a3367d5d0d"
+  "note": "0.20.106 OBJ 导入容错与去重",
+  "md5": "a705745f8c399cfc6e92df838ef2e58b"
 }
