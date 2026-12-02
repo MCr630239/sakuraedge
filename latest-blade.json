@@ -1,11 +1,11 @@
 {
-  "version": "0.20.120",
-  "url": "https://aka.doubaocdn.com/s/wO1IU10t88",
-  "size": 105485845,
+  "version": "0.20.121",
+  "url": "https://aka.doubaocdn.com/s/YWw7gyUjnm",
+  "size": 105487177,
   "channel": "stable",
-  "notes": "新增上下镜像（一笔同时画到上下对称位置，和左右镜像一起用是一笔四点）。优化：绘制面板按脏块重绘，拖笔每帧不再搬整张贴图；矩形拖动只回滚上一帧那块；生成的 jar 改 deflate，文本压掉 68%（112KB→37KB），png 照旧 store。修：jar 内 README 的 SA 说明过时。",
+  "notes": "重构：SA/持刀姿势白名单、刀光色转 int、OBJ 去壳、模组与刀 ID 清洗集中成模块级函数，jar 与 .ses 共用一套（jar 条目与上一版逐字节一致）。修：.ses 导出不走白名单，非法 SA 会原样写进工坊工程。优化：.ses 只存一份原始模型，93KB 的刀工程从约 202KB 降到 109KB；jar 预览不再逐像素统计贴图覆盖率。",
   "deltas": [],
-  "note": "0.20.120 优化代码：上下镜像 + 面板脏块重绘 + 矩形局部回滚 + jar deflate",
-  "md5": "eb8c3255b26f40c0edf23e8064e14891",
-  "sha256": "c0b5bdd422fc4add982c6f7dd12c438fb9af5346cbab2e5989a4727c11f6ef51"
+  "note": "0.20.121 重构代码：导出白名单/颜色/去壳/ID 清洗统一 + .ses 单份模型 + 预览不再扫全图",
+  "md5": "0a44415decbbf17399c5742e32e2dfdb",
+  "sha256": "e84f01ba128ed935c460d67843474b1dfb74431fe516419fc6744b21a5c9c9a8"
 }
