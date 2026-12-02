@@ -1,11 +1,11 @@
 {
-  "version": "0.20.119",
-  "url": "https://aka.doubaocdn.com/s/N1nuLOmHbY",
-  "size": 105481430,
+  "version": "0.20.120",
+  "url": "https://aka.doubaocdn.com/s/wO1IU10t88",
+  "size": 105485845,
   "channel": "stable",
-  "notes": "优化：接缝检查只读左右各 12px 窄带（1024 贴图每次少搬 5MB，-82%），Δ/最差行/覆盖率结果与原来等价；取样条与接缝条改用 ResizeObserver 缓存宽度，拖笔一帧不再触发 3~4 次强制布局；锁刀身带的裁剪范围加缓存，每个画笔点不再重算。",
+  "notes": "新增上下镜像（一笔同时画到上下对称位置，和左右镜像一起用是一笔四点）。优化：绘制面板按脏块重绘，拖笔每帧不再搬整张贴图；矩形拖动只回滚上一帧那块；生成的 jar 改 deflate，文本压掉 68%（112KB→37KB），png 照旧 store。修：jar 内 README 的 SA 说明过时。",
   "deltas": [],
-  "note": "0.20.119 代码优化：接缝检查窄带读取 + 布局读取缓存 + seamBand 缓存",
-  "md5": "efc3d8c98b65edd0266304a2e9c11c93",
-  "sha256": "d585a8ad880f8d3eb9d73728cc56cc72c1f61b9f7afcb645acf71ba34efb339e"
+  "note": "0.20.120 优化代码：上下镜像 + 面板脏块重绘 + 矩形局部回滚 + jar deflate",
+  "md5": "eb8c3255b26f40c0edf23e8064e14891",
+  "sha256": "c0b5bdd422fc4add982c6f7dd12c438fb9af5346cbab2e5989a4727c11f6ef51"
 }
