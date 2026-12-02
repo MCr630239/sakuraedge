@@ -1,11 +1,11 @@
 {
-  "version": "0.20.115",
-  "url": "https://aka.doubaocdn.com/s/A50u8v7koV",
-  "size": 105474800,
+  "version": "0.20.116",
+  "url": "https://aka.doubaocdn.com/s/AWBVYI5d0G",
+  "size": 105477724,
   "channel": "stable",
-  "notes": "修：生成 jar 与送工坊得到的居合技、刀光颜色不一致且不可改（jar 写死 void_slash + 0xFFD990D4，.ses 写死 judgement_cut + #3a3aff）；修持刀姿势写死 ninja。新增生成 jar 弹层可直接选居合技（8 个原版注册名）、持刀姿势、刀光颜色，选完记进工程。",
+  "notes": "修：接缝检查只说「明显断层」不说断在哪，现在逐行算差给出最严重那行的 y 区间、该行 Δ 和超阈值行数，并在左右对比条上画黄线标位置；修：左右边缘几乎空白时不再拿零星像素算 Δ 唬人，直接提示先画满；优化：三档提示都给可执行建议。",
   "deltas": [],
-  "note": "0.20.115 查 bug：两个导出口的 SA/刀光色不一致 + 开放 SA / 持刀姿势 / 刀光色",
-  "md5": "ae359c2c7570f57e8273585bb6c0ea03",
-  "sha256": "a518a109a2b102e5763bc724d6e67d5b91ae2f1e89bb4a9edede17c8fe2646f1"
+  "note": "0.20.116 查 bug：接缝检查定位断层位置 + 空白贴图不再误报",
+  "md5": "f7c5b49a28ca76ae7400bd3743724060",
+  "sha256": "b84a3b07c41a9346e01afec91e3fec1f038284ecd5fc00b166f11b81069bb21a"
 }
