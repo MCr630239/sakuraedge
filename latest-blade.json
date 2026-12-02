@@ -1,11 +1,11 @@
 {
-  "version": "0.20.118",
-  "url": "https://aka.doubaocdn.com/s/Nbj0RW2uYT",
-  "size": 105479756,
+  "version": "0.20.119",
+  "url": "https://aka.doubaocdn.com/s/N1nuLOmHbY",
+  "size": 105481430,
   "channel": "stable",
-  "notes": "修：「锁刀身带」锁错范围——提示写 y 0~185，实际裁剪用的是游戏采样窄带 y 134~186，开锁后刀尖刃根一笔画不上；现在锁刀身整段（整刀按自身 UV）并写出实际范围。修：同一把锁对油漆桶完全不起作用，桶照样漫到鞘区。优化：整刀 UV 包围盒加缓存，1024 贴图拖笔不再每点全图重扫。",
+  "notes": "优化：接缝检查只读左右各 12px 窄带（1024 贴图每次少搬 5MB，-82%），Δ/最差行/覆盖率结果与原来等价；取样条与接缝条改用 ResizeObserver 缓存宽度，拖笔一帧不再触发 3~4 次强制布局；锁刀身带的裁剪范围加缓存，每个画笔点不再重算。",
   "deltas": [],
-  "note": "0.20.118 查 bug：锁刀身带范围修正 + 油漆桶遵守锁带 + maskBox 缓存",
-  "md5": "69fbdbdec27ff1651d0279bba75df0c4",
-  "sha256": "e12c1cefca32d81786566ea041199bc3370e69c6ec97a7cca6b128245ae346a8"
+  "note": "0.20.119 代码优化：接缝检查窄带读取 + 布局读取缓存 + seamBand 缓存",
+  "md5": "efc3d8c98b65edd0266304a2e9c11c93",
+  "sha256": "d585a8ad880f8d3eb9d73728cc56cc72c1f61b9f7afcb645acf71ba34efb339e"
 }
