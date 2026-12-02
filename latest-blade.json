@@ -1,11 +1,11 @@
 {
-  "version": "0.20.114",
-  "url": "https://aka.doubaocdn.com/s/n2yaRiCSUL",
-  "size": 105472431,
+  "version": "0.20.115",
+  "url": "https://aka.doubaocdn.com/s/A50u8v7koV",
+  "size": 105474800,
   "channel": "stable",
-  "notes": "修：更新包下载后从不校验摘要（CDN 错误页/断流也会被当完整包解压替换）；修「秒装」缓存一直没生效（界面没传 size，每次都重下 100MB）；修清单摘要字段对不上（程序读 sha256、发版写 md5，等于从没校验过）。现在 md5/sha256 有哪个校验哪个，不符立刻删包并报实际值。",
+  "notes": "修：生成 jar 与送工坊得到的居合技、刀光颜色不一致且不可改（jar 写死 void_slash + 0xFFD990D4，.ses 写死 judgement_cut + #3a3aff）；修持刀姿势写死 ninja。新增生成 jar 弹层可直接选居合技（8 个原版注册名）、持刀姿势、刀光颜色，选完记进工程。",
   "deltas": [],
-  "note": "0.20.114 查 bug：更新包完整性校验 / 秒装缓存失效 / 摘要字段不匹配",
-  "md5": "136176aad7d9fc0a365499ae82c65bc8",
-  "sha256": "e1265495d29b282ede396727d05e1cb66c8b1ed0f401e849f5177d433c6fc0f7"
+  "note": "0.20.115 查 bug：两个导出口的 SA/刀光色不一致 + 开放 SA / 持刀姿势 / 刀光色",
+  "md5": "ae359c2c7570f57e8273585bb6c0ea03",
+  "sha256": "a518a109a2b102e5763bc724d6e67d5b91ae2f1e89bb4a9edede17c8fe2646f1"
 }
