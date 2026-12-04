@@ -1,11 +1,11 @@
 {
-  "version": "0.20.127",
-  "url": "https://aka.doubaocdn.com/s/8gupsXPenp",
-  "size": 105497562,
+  "version": "0.20.128",
+  "url": "https://aka.doubaocdn.com/s/H7BbMYXHlK",
+  "size": 105501681,
   "channel": "stable",
-  "notes": "新增发版前自检 electron scripts/smoke.js：15 项数据断言 + 贴图/绘制面板截图与基线逐像素比，有失败就返回非 0 不发版。这套正是为 0.20.126 那种「断言全绿但贴图被叠加层黑底盖住」的问题加的。",
+  "notes": "反馈不用去 GitHub：菜单「反馈/提建议」弹出面板，自动填好版本/平台/更新源/当前刀/贴图尺寸/最近日志，点一下复制就能贴到 B 站评论区或私信；GitHub 缩成小按钮。修：版本号取 Electron 版本的问题（改用工程 package.json）。自检加到 18 项、截图回归固定窗口尺寸。",
   "deltas": [],
-  "note": "0.20.127 发版前自检（smoke + 截图回归）",
-  "md5": "118a8f8ec224b2adfc0d2816d7315f9e",
-  "sha256": "03a39cd339fa4d3bd6daecee4a6023223402fc845f585b5900259f9a9249ff08"
+  "note": "0.20.128 内置反馈面板 + 自检 18 项",
+  "md5": "fec10d083298607ac1cd67b2b742bcdf",
+  "sha256": "def67c6a24f20ec680835a6b7f0bac929cc21bc78302807f95c1c4d6feef3f3d"
 }
