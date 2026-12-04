@@ -1,11 +1,11 @@
 {
-  "version": "0.20.128",
-  "url": "https://aka.doubaocdn.com/s/H7BbMYXHlK",
-  "size": 105501681,
+  "version": "0.20.129",
+  "url": "https://aka.doubaocdn.com/s/iPV8Yxqz1F",
+  "size": 105502043,
   "channel": "stable",
-  "notes": "反馈不用去 GitHub：菜单「反馈/提建议」弹出面板，自动填好版本/平台/更新源/当前刀/贴图尺寸/最近日志，点一下复制就能贴到 B 站评论区或私信；GitHub 缩成小按钮。修：版本号取 Electron 版本的问题（改用工程 package.json）。自检加到 18 项、截图回归固定窗口尺寸。",
+  "notes": "反馈入口提到工具栏：顶部「反馈」按钮直接开面板（不用去「帮助」里翻，也不用 GitHub）；手机端工具栏只显示图标，唯独反馈保留文字。自检 19 项。",
   "deltas": [],
-  "note": "0.20.128 内置反馈面板 + 自检 18 项",
-  "md5": "fec10d083298607ac1cd67b2b742bcdf",
-  "sha256": "def67c6a24f20ec680835a6b7f0bac929cc21bc78302807f95c1c4d6feef3f3d"
+  "note": "0.20.129 反馈按钮上工具栏",
+  "md5": "9520c1a94cc50302d98ac7515e0e700a",
+  "sha256": "64bcfaddd7c428f30656d08be7eac4223c10c08d1c4ef3bc9f5ae40e29247c0b"
 }
