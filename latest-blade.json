@@ -1,11 +1,11 @@
 {
-  "version": "0.20.129",
-  "url": "https://aka.doubaocdn.com/s/iPV8Yxqz1F",
-  "size": 105502043,
+  "version": "0.20.130",
+  "url": "https://aka.doubaocdn.com/s/dbEbjMEEMt",
+  "size": 105501860,
   "channel": "stable",
-  "notes": "反馈入口提到工具栏：顶部「反馈」按钮直接开面板（不用去「帮助」里翻，也不用 GitHub）；手机端工具栏只显示图标，唯独反馈保留文字。自检 19 项。",
+  "notes": "手机网页版工具栏改成换行铺满：原来一行横向滚动、宽 1063px 塞进 390px 屏幕，右边按钮全在屏幕外（帮助/反馈等于不存在）。自检 20 项，含网页版手机视口工具栏全部可见。",
   "deltas": [],
-  "note": "0.20.129 反馈按钮上工具栏",
-  "md5": "9520c1a94cc50302d98ac7515e0e700a",
-  "sha256": "64bcfaddd7c428f30656d08be7eac4223c10c08d1c4ef3bc9f5ae40e29247c0b"
+  "note": "0.20.130 手机端工具栏换行",
+  "md5": "b66f9d73d3fc738d7f33a6332e5b801c",
+  "sha256": "ef1b98e779041ca83b599e154fb8855fd2e71eb00d8156164199c4b2afaf70ee"
 }
