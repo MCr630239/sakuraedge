@@ -1,11 +1,11 @@
 {
-  "version": "0.20.125",
-  "url": "https://aka.doubaocdn.com/s/drrYDrmzLy",
-  "size": 105495624,
+  "version": "0.20.126",
+  "url": "https://aka.doubaocdn.com/s/fn3NOjtFE9",
+  "size": 105496550,
   "channel": "stable",
-  "notes": "修半透明笔浓度不均：一笔内每点单独叠 alpha，线心比线边浓一倍；改为整笔画在不透明笔迹层、松手整体合成一次（30% 红笔长线沿线 20 点只有 1 种颜色）。拖动时面板实时预览笔迹。硬边阈 48→128，1024 下最粗笔也不再抗锯齿。",
+  "notes": "修贴图面板只显示 UV 岛、看不到贴图：UV 叠加层继承了 .texbox canvas 的深色底，黑底把下面的贴图整块盖住；该层改为透明后恢复显示（桌面版与网页版同修）。",
   "deltas": [],
-  "note": "0.20.125 半透明笔迹层 + 硬边阈值",
-  "md5": "80f066e4f0f0be1a371b8555e20b553e",
-  "sha256": "1da45e21b99709d772d2fe642d8b5aa7e8228db0c23ab734600023178c2fbedf"
+  "note": "0.20.126 修贴图被 UV 叠加层黑底遮挡",
+  "md5": "1f72fecbfb340153e704a9b446a6d405",
+  "sha256": "5fc6c5a91822e3c6df68b7a90b80cb5a7976b34bfb0fd2654e11cca06b3bcbf7"
 }
