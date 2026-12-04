@@ -1,11 +1,11 @@
 {
-  "version": "0.20.122",
-  "url": "https://aka.doubaocdn.com/s/uYWcyG9XiV",
-  "size": 105488412,
+  "version": "0.20.123",
+  "url": "https://aka.doubaocdn.com/s/QJCAAtzeLN",
+  "size": 105492832,
   "channel": "stable",
-  "notes": "新增网页版：单文件 HTML，浏览器打开即用，手机也能建模 / 画贴图 / 导出 jar 与 .ses（保存走浏览器下载，没有自动更新与「存到 mods」）。新增手机端布局（底部三页签）与 3D 双指缩放。修：画布 setPointerCapture 抛错会打断拾取（触控笔断开时触发）。",
+  "notes": "绘制手感重做：画笔与椭圆改硬边像素填充（不再有抗锯齿灰边）、橡皮只重画笔刷覆盖的那一块、笔画间距按笔径自适应（1024 贴图拖笔不再粘）。网页版手机加绘制浮条（笔色/笔粗/橡皮）与进绘制自动 2×。",
   "deltas": [],
-  "note": "0.20.122 网页版 + 手机适配 + 双指缩放",
-  "md5": "2c4b9b35134da16fb7bfdf140fa47fff",
-  "sha256": "6c02447b549491b9c687caedc29727483533dc5dbdab477e3b5d8cc1db4bbf2d"
+  "note": "0.20.123 硬边像素笔 + 橡皮局部重绘 + 手机绘制浮条",
+  "md5": "4c9e35d80d82abadfb726599b4f31981",
+  "sha256": "4ee390e6324e812b77bb6499ab2469dd2f0109b6d6e06e06ae6e0a5d6d4c2bca"
 }
