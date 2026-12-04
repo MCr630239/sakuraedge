@@ -1,11 +1,11 @@
 {
-  "version": "0.20.126",
-  "url": "https://aka.doubaocdn.com/s/fn3NOjtFE9",
-  "size": 105496550,
+  "version": "0.20.127",
+  "url": "https://aka.doubaocdn.com/s/8gupsXPenp",
+  "size": 105497562,
   "channel": "stable",
-  "notes": "修贴图面板只显示 UV 岛、看不到贴图：UV 叠加层继承了 .texbox canvas 的深色底，黑底把下面的贴图整块盖住；该层改为透明后恢复显示（桌面版与网页版同修）。",
+  "notes": "新增发版前自检 electron scripts/smoke.js：15 项数据断言 + 贴图/绘制面板截图与基线逐像素比，有失败就返回非 0 不发版。这套正是为 0.20.126 那种「断言全绿但贴图被叠加层黑底盖住」的问题加的。",
   "deltas": [],
-  "note": "0.20.126 修贴图被 UV 叠加层黑底遮挡",
-  "md5": "1f72fecbfb340153e704a9b446a6d405",
-  "sha256": "5fc6c5a91822e3c6df68b7a90b80cb5a7976b34bfb0fd2654e11cca06b3bcbf7"
+  "note": "0.20.127 发版前自检（smoke + 截图回归）",
+  "md5": "118a8f8ec224b2adfc0d2816d7315f9e",
+  "sha256": "03a39cd339fa4d3bd6daecee4a6023223402fc845f585b5900259f9a9249ff08"
 }
