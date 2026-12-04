@@ -1,11 +1,11 @@
 {
-  "version": "0.20.121",
-  "url": "https://aka.doubaocdn.com/s/YWw7gyUjnm",
-  "size": 105487177,
+  "version": "0.20.122",
+  "url": "https://aka.doubaocdn.com/s/uYWcyG9XiV",
+  "size": 105488412,
   "channel": "stable",
-  "notes": "重构：SA/持刀姿势白名单、刀光色转 int、OBJ 去壳、模组与刀 ID 清洗集中成模块级函数，jar 与 .ses 共用一套（jar 条目与上一版逐字节一致）。修：.ses 导出不走白名单，非法 SA 会原样写进工坊工程。优化：.ses 只存一份原始模型，93KB 的刀工程从约 202KB 降到 109KB；jar 预览不再逐像素统计贴图覆盖率。",
+  "notes": "新增网页版：单文件 HTML，浏览器打开即用，手机也能建模 / 画贴图 / 导出 jar 与 .ses（保存走浏览器下载，没有自动更新与「存到 mods」）。新增手机端布局（底部三页签）与 3D 双指缩放。修：画布 setPointerCapture 抛错会打断拾取（触控笔断开时触发）。",
   "deltas": [],
-  "note": "0.20.121 重构代码：导出白名单/颜色/去壳/ID 清洗统一 + .ses 单份模型 + 预览不再扫全图",
-  "md5": "0a44415decbbf17399c5742e32e2dfdb",
-  "sha256": "e84f01ba128ed935c460d67843474b1dfb74431fe516419fc6744b21a5c9c9a8"
+  "note": "0.20.122 网页版 + 手机适配 + 双指缩放",
+  "md5": "2c4b9b35134da16fb7bfdf140fa47fff",
+  "sha256": "6c02447b549491b9c687caedc29727483533dc5dbdab477e3b5d8cc1db4bbf2d"
 }
