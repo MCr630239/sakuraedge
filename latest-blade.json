@@ -1,11 +1,11 @@
 {
-  "version": "0.20.134",
-  "url": "https://aka.doubaocdn.com/s/SdUO32IpvP",
-  "size": 105508249,
+  "version": "0.20.135",
+  "url": "https://aka.doubaocdn.com/s/2U3PxjixIW",
+  "size": 105508825,
   "channel": "stable",
-  "notes": "贴图缩放新增「适应」档：按绘制面板实际大小自动挑最大档（1500×900 下为 2×），整图完整可见、不出滚动条，窗口变化自动重算；修下拉选「适应」被退回 1× 的问题。自检 27 项。",
+  "notes": "性能（手机）：3D 渲染分辨率上限 DPR 2→1.5、窄屏关 MSAA，390 宽屏幕渲染像素 92 万→52 万（-44%）；新增 __bfPerf 性能探针。自检 28 项。",
   "deltas": [],
-  "note": "0.20.134 缩放适应档",
-  "md5": "e86214ce1bac6681394b3d7c720e70d5",
-  "sha256": "0342edb852040571ff8297ba741a1028c3a953b81b977769152b44c852ead109"
+  "note": "0.20.135 手机渲染性能",
+  "md5": "319ef1d1cd6c6a7aa8feab2969e2a4ed",
+  "sha256": "d7f0bba8d3c671fa2793e7aeb7ac9eb35a0fe76a9391d6853f5d093f5142f84b"
 }
