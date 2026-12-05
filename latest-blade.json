@@ -1,11 +1,11 @@
 {
-  "version": "0.20.133",
-  "url": "https://aka.doubaocdn.com/s/dJObPOiTpC",
-  "size": 105507251,
+  "version": "0.20.134",
+  "url": "https://aka.doubaocdn.com/s/SdUO32IpvP",
+  "size": 105508249,
   "channel": "stable",
-  "notes": "修：贴图 4× 档下半张被裁且滚不到（overflow 被清空），现在所有档位可滚、62vh；新增 Ctrl+滚轮换缩放、Shift+滚轮调笔粗。自检 26 项。",
+  "notes": "贴图缩放新增「适应」档：按绘制面板实际大小自动挑最大档（1500×900 下为 2×），整图完整可见、不出滚动条，窗口变化自动重算；修下拉选「适应」被退回 1× 的问题。自检 27 项。",
   "deltas": [],
-  "note": "0.20.133 缩放档修复 + 滚轮快捷",
-  "md5": "5568804163bcf384833facc0b5846fc7",
-  "sha256": "6a9fede9d65931edbb774555b9feaca0486675462eea06a90d5ff855c1a7945c"
+  "note": "0.20.134 缩放适应档",
+  "md5": "e86214ce1bac6681394b3d7c720e70d5",
+  "sha256": "0342edb852040571ff8297ba741a1028c3a953b81b977769152b44c852ead109"
 }
