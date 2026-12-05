@@ -1,11 +1,11 @@
 {
-  "version": "0.20.131",
-  "url": "https://aka.doubaocdn.com/s/BZIB29PHlp",
-  "size": 105504153,
+  "version": "0.20.132",
+  "url": "https://aka.doubaocdn.com/s/jRYWmsmTxq",
+  "size": 105505392,
   "channel": "stable",
-  "notes": "手机端新增「全屏」按钮：收起工具栏/视图条/状态栏/页签，画布 590→817px，右下角退出（Esc 也行），切换后自动重新取景。手机端收起顶部搜索框，工具栏 151→123px。自检 22 项。",
+  "notes": "贴图上新增「笔刷预览圈」（直径=笔径，白圈带暗边）；笔粗上限 26→64，大笔涂底色不用反复刷；修桌面端误显示手机「全屏/退出全屏」按钮。自检 24 项。",
   "deltas": [],
-  "note": "0.20.131 手机全屏画布",
-  "md5": "c723326239b2d4432b5ab5517826cada",
-  "sha256": "31d4dfd4f371e7ac4f94ddba6fc03173933fd35bf9685fc9d7d2dc332dcc00fa"
+  "note": "0.20.132 笔刷预览圈 + 笔粗 64",
+  "md5": "adcf602266b74dcd128abe82afe04afa",
+  "sha256": "126e32afa050cc80a1307b22b4a2b8b0b0d5a9cbbf5e60d6e1b30e39b0c0b5a1"
 }
