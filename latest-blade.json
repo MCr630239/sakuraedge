@@ -1,11 +1,11 @@
 {
-  "version": "0.20.132",
-  "url": "https://aka.doubaocdn.com/s/jRYWmsmTxq",
-  "size": 105505392,
+  "version": "0.20.133",
+  "url": "https://aka.doubaocdn.com/s/dJObPOiTpC",
+  "size": 105507251,
   "channel": "stable",
-  "notes": "贴图上新增「笔刷预览圈」（直径=笔径，白圈带暗边）；笔粗上限 26→64，大笔涂底色不用反复刷；修桌面端误显示手机「全屏/退出全屏」按钮。自检 24 项。",
+  "notes": "修：贴图 4× 档下半张被裁且滚不到（overflow 被清空），现在所有档位可滚、62vh；新增 Ctrl+滚轮换缩放、Shift+滚轮调笔粗。自检 26 项。",
   "deltas": [],
-  "note": "0.20.132 笔刷预览圈 + 笔粗 64",
-  "md5": "adcf602266b74dcd128abe82afe04afa",
-  "sha256": "126e32afa050cc80a1306f6b820808c74d7aac7f79e779b3e3b31bde6c7a18d0"
+  "note": "0.20.133 缩放档修复 + 滚轮快捷",
+  "md5": "5568804163bcf384833facc0b5846fc7",
+  "sha256": "6a9fede9d65931edbb774555b9feaca0486675462eea06a90d5ff855c1a7945c"
 }
