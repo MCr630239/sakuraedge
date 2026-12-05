@@ -1,11 +1,11 @@
 {
-  "version": "0.20.130",
-  "url": "https://aka.doubaocdn.com/s/dbEbjMEEMt",
-  "size": 105501860,
+  "version": "0.20.131",
+  "url": "https://aka.doubaocdn.com/s/BZIB29PHlp",
+  "size": 105504153,
   "channel": "stable",
-  "notes": "手机网页版工具栏改成换行铺满：原来一行横向滚动、宽 1063px 塞进 390px 屏幕，右边按钮全在屏幕外（帮助/反馈等于不存在）。自检 20 项，含网页版手机视口工具栏全部可见。",
+  "notes": "手机端新增「全屏」按钮：收起工具栏/视图条/状态栏/页签，画布 590→817px，右下角退出（Esc 也行），切换后自动重新取景。手机端收起顶部搜索框，工具栏 151→123px。自检 22 项。",
   "deltas": [],
-  "note": "0.20.130 手机端工具栏换行",
-  "md5": "b66f9d73d3fc738d7f33a6332e5b801c",
-  "sha256": "ef1b98e779041ca83b599e154fb8855fd2e71eb00d8156164199c4b2afaf70ee"
+  "note": "0.20.131 手机全屏画布",
+  "md5": "c723326239b2d4432b5ab5517826cada",
+  "sha256": "31d4dfd4f371e7ac4f94ddba6fc03173933fd35bf9685fc9d7d2dc332dcc00fa"
 }
