@@ -1,11 +1,11 @@
 {
-  "version": "0.20.135",
-  "url": "https://aka.doubaocdn.com/s/2U3PxjixIW",
-  "size": 105508825,
+  "version": "0.20.136",
+  "url": "https://aka.doubaocdn.com/s/zIFoFN4mju",
+  "size": 105509146,
   "channel": "stable",
-  "notes": "性能（手机）：3D 渲染分辨率上限 DPR 2→1.5、窄屏关 MSAA，390 宽屏幕渲染像素 92 万→52 万（-44%）；新增 __bfPerf 性能探针。自检 28 项。",
+  "notes": "性能：UV 遮罩按指纹复用，几何重建 31.9→23.8ms（-25%），拖参数滑杆更跟手；新增 __bfBench() 分项计时（重建/面板重绘/UV 层）。自检 29 项。",
   "deltas": [],
-  "note": "0.20.135 手机渲染性能",
-  "md5": "319ef1d1cd6c6a7aa8feab2969e2a4ed",
-  "sha256": "d7f0bba8d3c671fa2793e7aeb7ac9eb35a0fe76a9391d6853f5d093f5142f84b"
+  "note": "0.20.136 重建性能",
+  "md5": "e978c7519af58d07d8c5520ae8c1fb13",
+  "sha256": "3e7ebda6269fcdbf99c577d148d35217d289b6a680b43ae651382e5f81eec99c"
 }
