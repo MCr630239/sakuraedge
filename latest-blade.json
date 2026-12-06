@@ -1,11 +1,11 @@
 {
-  "version": "0.20.136",
-  "url": "https://aka.doubaocdn.com/s/zIFoFN4mju",
-  "size": 105509146,
+  "version": "0.20.137",
+  "url": "https://aka.doubaocdn.com/s/K7rfKEVNtA",
+  "size": 105510341,
   "channel": "stable",
-  "notes": "性能：UV 遮罩按指纹复用，几何重建 31.9→23.8ms（-25%），拖参数滑杆更跟手；新增 __bfBench() 分项计时（重建/面板重绘/UV 层）。自检 29 项。",
+  "notes": "性能：顶头/缘头/血槽在完整刀与损坏刀两条路径上各建一次，参数相同纯白算，改为建一次共用；物品图标重复 clone 合并。重建 23.8→22.4ms（对比 0.20.135 的 31.9ms 累计 -30%）。自检 29 项，预算收紧到 40ms。",
   "deltas": [],
-  "note": "0.20.136 重建性能",
-  "md5": "e978c7519af58d07d8c5520ae8c1fb13",
-  "sha256": "3e7ebda6269fcdbf99c577d148d35217d289b6a680b43ae651382e5f81eec99c"
+  "note": "0.20.137 去重复几何构建",
+  "md5": "f2ef553b58bc34cbf2f5d992118752a3",
+  "sha256": "5c901991c0d9ecdb32a17a0cd56b3c8bab47df8d98b3cd6c98f594fc896c790c"
 }
