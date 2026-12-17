@@ -1,11 +1,11 @@
 {
-  "version": "0.44.1",
-  "url": "https://aka.doubaocdn.com/s/pijCOeREUn",
-  "size": 16351692,
+  "version": "0.45.0",
+  "url": "https://aka.doubaocdn.com/s/1BHIRu7Ju8",
+  "size": 16362729,
   "channel": "stable",
-  "notes": "修 UV 上下镜像：核对「村正 256×512 整刀」UV 行范围时查出的大缺陷——光栅器采样把 v 又翻了一次（网格 uv 本来就是网页版 / 原版 MC 约定 v=0 在图顶），导致所有 3D 预览、绘制页 UV 岛、贴图分区框、部件聚焦框、锁带 / 接缝取样带整体上下颠倒。现已改成 行 = v×(h-1)：参数刀刀身带回到 y134~186、鞘 y212~240（与网页版 uv-rules.js 一致），3D 里刃口亮带、柄、镡各归各位；内置刀 / 整刀在 3D 里柄是棕色缠绳纹、护手金饰、刀条银白条，绘制页青 / 琥珀 UV 岛逐个压在 atlas 对应图案上。顺带：默认模板底色改成网页版的 #131920；整刀 / 内置刀下接缝检查不再乱报断层（面板显示「整刀 · 不适用」并说明），「融合边缘」点了不刷图集，「检查」里对应项也写明不适用；参数刀接缝检查与融合边缘照旧（Δ2 能接上，可撤销）。",
+  "notes": "出包一致性 + 拖拽导入 + 快修。① 工坊里设的配方门槛（击杀 / 精炼 / 耀魂）现在真的写进配方 JSON 的 key.B.request（kill / refine / proud_soul，>0 才写，照樱刃工坊口径；全 0 时输出与 0.44.1 一致）；刀光 SE（左栏新增「刀光 SE 列表」字段，逗号分隔的 ResourceLocation）写进刀定义 special_effects；剑型新增「千杀」（fierceredge）；居合技新增第 9 项「自定义」（ID 填左栏「自定义居合技」）；unbreakable / render.color_inverse 也随 .ses 往返保留；.ses 的 recipe.type / source 原样带回；.ses 攻击力 / 耐久按 1~40 / 1~800 夹取与出 jar 同口径。② .bfm.json 补写 enchantments / properties.sword_type / effects / unbreakable / colorInverse / fxInJar / recipe，自家导出的 .bfm.json 再打开不再静默丢附魔剑型配方（实测 .bfm.json → .bfp → .bfm.json 全字段相同）。③ 窗口支持拖文件：PNG 换主贴图（压撤销栈，按 Shift = 换 64×32 光壳）· OBJ 挂附加元素 · json/bfp/ses 直接打开工程；命令行也加了 --drop <文件> 同入口。④ 建模页左栏缩略图补画分区虚线框（刀身青 / 鞘琥珀）。⑤ 整刀模式拦下「翻转 V」（UV 来自原版 OBJ，翻了图集就对不上），导出侧对整刀也统一屏蔽 flipV；整刀 .bfp 重开保留原文件名；工坊导出弹层高度随字段数算不再压住英文名；F1 与工具条「帮助」合并成一套文案；「新建」复位工坊状态。",
   "deltas": [],
-  "note": "0.44.1 UV 上下镜像修正 + 整刀模式守则",
-  "md5": "792f3a49c76cce174b0865d2b7c43fb2",
-  "sha256": "19900f53c482471727e4c0701d5f8b7229fe975ebe1121ab833ff9179f61d050"
+  "note": "0.45.0 出包一致性（配方门槛 / SE / 千杀 / 自定义奥义 / .bfm 补键）+ 拖拽导入 + 快修",
+  "md5": "74107838d549fe8d0772d445b4b704c0",
+  "sha256": "bda78589924c215514b0c1edbeed2ee462c73b8302581c14c6bff876e67e610f"
 }
