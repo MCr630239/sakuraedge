@@ -1,11 +1,11 @@
 {
-  "version": "0.45.0",
-  "url": "https://aka.doubaocdn.com/s/1BHIRu7Ju8",
-  "size": 16362729,
+  "version": "0.46.0",
+  "url": "https://aka.doubaocdn.com/s/ZCBhUEz0Rr",
+  "size": 16379899,
   "channel": "stable",
-  "notes": "出包一致性 + 拖拽导入 + 快修。① 工坊里设的配方门槛（击杀 / 精炼 / 耀魂）现在真的写进配方 JSON 的 key.B.request（kill / refine / proud_soul，>0 才写，照樱刃工坊口径；全 0 时输出与 0.44.1 一致）；刀光 SE（左栏新增「刀光 SE 列表」字段，逗号分隔的 ResourceLocation）写进刀定义 special_effects；剑型新增「千杀」（fierceredge）；居合技新增第 9 项「自定义」（ID 填左栏「自定义居合技」）；unbreakable / render.color_inverse 也随 .ses 往返保留；.ses 的 recipe.type / source 原样带回；.ses 攻击力 / 耐久按 1~40 / 1~800 夹取与出 jar 同口径。② .bfm.json 补写 enchantments / properties.sword_type / effects / unbreakable / colorInverse / fxInJar / recipe，自家导出的 .bfm.json 再打开不再静默丢附魔剑型配方（实测 .bfm.json → .bfp → .bfm.json 全字段相同）。③ 窗口支持拖文件：PNG 换主贴图（压撤销栈，按 Shift = 换 64×32 光壳）· OBJ 挂附加元素 · json/bfp/ses 直接打开工程；命令行也加了 --drop <文件> 同入口。④ 建模页左栏缩略图补画分区虚线框（刀身青 / 鞘琥珀）。⑤ 整刀模式拦下「翻转 V」（UV 来自原版 OBJ，翻了图集就对不上），导出侧对整刀也统一屏蔽 flipV；整刀 .bfp 重开保留原文件名；工坊导出弹层高度随字段数算不再压住英文名；F1 与工具条「帮助」合并成一套文案；「新建」复位工坊状态。",
+  "notes": "分件参数出几何 + 滚轮右栏 + 一排修补。① 网页版只存不算的 5 个分件参数原生版真的建出几何：镡形状（椭圆/正圆/方/十字，照网页版 guardProfile）、柄棱数（六/八/十/十二角）、柄卷（1~12 圈缠绳，取柄的编织纹）、鞘口环、鞘尾护（套鞘截面的金属环，取样原版底部深蓝金属区）；右栏形状页底部新增「分件」区、点击即重建、面数实时变（默认 476 面 → 全开 700 面 / 878 顶点），5 项参数照旧走 .bfp/.ses/.bfm.json 往返，导出 OBJ/jar/资源包一起带新几何（默认参数逐字节仍是原版网格，导出 OBJ 与 0.45.0 完全一致）。② 右栏形状页支持滚轮上下滚，800 高窗口下面几行不再被状态栏裁掉。③ 修：最近打开下拉点条目被底下视口顶栏按钮抢走（点列表项变成切视角/贴图聚焦），现在只在条目区找命中；换工程时工坊刀定义串味（上一把的自定义居合技/刀光 SE/不毁/反色/附魔/剑型/门槛/配方），「新建」一并整套复位；配方材料补上「耀魂球」slashblade:proudsoul_sphere（工坊默认核心材料），表外物品 ID 原样往返不再被替换；自定义居合技在附属包弹层/出包摘要显示实际 ID；命令行 --ses <路径> 真的写到该路径。",
   "deltas": [],
-  "note": "0.45.0 出包一致性（配方门槛 / SE / 千杀 / 自定义奥义 / .bfm 补键）+ 拖拽导入 + 快修",
-  "md5": "74107838d549fe8d0772d445b4b704c0",
-  "sha256": "bda78589924c215514b0c1edbeed2ee462c73b8302581c14c6bff876e67e610f"
+  "note": "0.46.0 分件参数出几何（镡形/柄棱/柄卷/鞘口尾）+ 右栏滚动 + 跨工程串味/材料表/最近打开命中修补",
+  "md5": "c5ac141c4834aedf32c47c4285acf0e0",
+  "sha256": "8cb7a7ee8e1bc08066913e09e38c4b62be9846b4e2ee188de9d32077da7c236b"
 }
