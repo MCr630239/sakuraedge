@@ -1,11 +1,11 @@
 {
-  "version": "0.50.0",
-  "url": "https://aka.doubaocdn.com/s/FAkKKnjhEv",
-  "size": 16466902,
+  "version": "0.51.0",
+  "url": "https://aka.doubaocdn.com/s/Wc2wxDW4cu",
+  "size": 16475172,
   "channel": "stable",
-  "notes": "绘制体验补齐 + 按组 UV 自检。① Shift+落笔直线：照网页 paint.anchor 语义，从上一笔终点拉直线到点击处，锚点随后更新，和笔粗/镜像/锁带兼容。② [ / ] 调笔粗：绘制模式按 [ 减 1、] 加 1，Shift 一次 4 档（1~64），状态栏与左侧刻度同步。③ 绘制页 3D 实时预览：标题旁「3D 预览」开关，空档区浮动小视口用实时贴图重绘当前刀身，每笔刷新。④ 按组 UV 自检：「检查」弹层新增 8 组（blade/sheath/effect/blade_damaged/blade_fragment/item_blade/item_damaged/item_bladens）各自 u/v 范围、顶点数与越界点数。验证：默认导出 OBJ 102048 / PNG 131406 / jar 303261 与旧基线逐字节一致；Wine 实测 3D 预览开关、Shift 直线、笔粗 10→12、UV 分段自检弹层均正常。",
+  "notes": "预设跨机迁移 + 滑杆滚轮微调。① 自定义预设导出/导入 .bfp.json：右栏预设页新增两按钮，格式与网页版 bladeforge-presets/1 一致，网页/Electron 导出的预设可直接导入，原生导出的也能还给网页版；导入做字段白名单、类型校验、范围夹取（照 fieldRange），同名覆盖、最多 5 条、坏条目跳过。② 滑杆滚轮微调：鼠标停在右栏参数滑杆上滚滚轮改一格，Shift 一次 10 格、Alt 十分之一格，同一滑杆 600ms 内只压一帧撤销；不在滑杆上照旧滚整页。③ 命令行 --presets-in / --presets-out（坏文件返回 11、导出失败 12）。验证：Wine 实测 GUI 存预设后 CLI 导出合法 JSON；伪造文件 len=999→夹到 360、wid=12.5、bladeOn=false、wrapCount=7、未知/坏键丢弃、缺键回落默认；同名重复导入覆盖不新增；坏 JSON 返回 11；滑杆滚轮 253→254→255→Shift 265→下滚 264；默认导出基线 OBJ 102048 / PNG 131406 / jar 303261 不变。",
   "deltas": [],
-  "note": "0.50.0 绘制体验补齐：Shift 直线 + [ ] 笔粗 + 3D 实时预览 + 按组 UV 自检",
-  "md5": "1372a67459c8567cc94237aca89be70a",
-  "sha256": "12a574668a34fab4aeb0a3a9e8618f6586f68e819dbf40eb31aed5b93632c61e"
+  "note": "0.51.0 预设导出/导入 .bfp.json（网页版同格式）+ 滑杆滚轮微调 + CLI --presets-in/out",
+  "md5": "c3231b5d553b2dcfcbedc99b5b16288d",
+  "sha256": "ed41b7e7a1c9fd13e795d26ace21011c7ad2ef6a037a5f9fad33cb71613b5f61"
 }
