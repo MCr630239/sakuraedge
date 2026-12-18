@@ -1,11 +1,11 @@
 {
-  "version": "0.48.0",
-  "url": "https://aka.doubaocdn.com/s/uDw1WY8r8G",
-  "size": 16392863,
+  "version": "0.49.0",
+  "url": "https://aka.doubaocdn.com/s/lSsU2Cb1V3",
+  "size": 16407271,
   "channel": "stable",
-  "notes": "八项遗留一次清。① 工坊字段接中文 IME（IMM32，组字串琥珀色实时预览，提交写入且不重复，支持 Ctrl+V / WM_PASTE）。② 配方类型 UI：合成台 / 强化 / 锻造台 / 不写，配合左栏新增「源刀 ID」生成 shaped_blade 或 slashblade:slashblade_smithing 配方，.bfp / .bfm.json / .ses 同步 recsource。③ 整刀模式锁带改为按刀身 UV 实际覆盖的行掩码 lockRows（画笔/填充/矩形/椭圆/白色点线框一致）。④ 进入整刀缓存参数刀贴图、丢掉整刀还原参数刀贴图并保留整刀贴图缓存（按 key 最多 8 条，新建清空），再载入同一把整刀自动带回涂改。⑤ 整刀 .ses 写出 whole（file/name/scale/builtin/text），经 .ses 往返不再退回参数刀。⑥ --ses / --ses-out 目录不存在或只读返回退出码 10。⑦ 开启 Per-Monitor V2 高 DPI：离屏位图按设备像素、world transform 整体放大、鼠标坐标反算、WM_DPICHANGED 跨屏重排。⑧ 网页版 geometry.js 补齐 5 个分件参数几何（镡形/柄棱/柄卷/鞘口鞘尾）并重建 bundle.js 与 web/dist HTML。默认参数导出 OBJ / 贴图 / jar 与 0.46/0.47 基线逐字节一致。",
+  "notes": "候选表收尾 + 视口/色板交互。① 视口黄色手柄：刀尖 / 中部 / 镡 / 柄尾四球拖拽改长度、上翘、镡高、柄长，按下压一帧撤销、实时重建，顶栏「手柄」开关。② 原版基准叠加：顶栏「基准」叠原版参考轮廓（长 253 / 上翘 22 / 刃宽 10 上下青线 + 灰蓝柄尾线）。③ 自定义色板：绘制页最多 16 色 2 列排，末格「＋」系统取色器加色，右键色块删色（至少留 1 色），存 exe 同目录 palette.txt；建模页左栏色板同步读取。④ 双击反查 UV：按最近深度取重心插值 UV，左栏缩略图 / 绘制页贴图画品红十字，状态栏报组名、u/v、像素坐标与颜色。⑤ 自由元素贴图区：方 / 圆柱 / 球 / 棱锥 / 棱柱 / 圆锥 / 圆环可切换刀身 / 柄 / 镡 / 鞘四个贴图区，.bfp / .bfm.json / .ses 全链路往返保留。⑥ 首跑公告：首次启动按版本号弹一次（announce-0.49.txt 标记），命令行批处理不弹也不消耗标记。验证：默认参数导出 OBJ 102048 / PNG 131406 / jar 303261 与旧基线逐字节一致。",
   "deltas": [],
-  "note": "0.48.0 工坊中文 IME + 配方类型（合成台/强化/锻造台/不写）+ 整刀锁带按 UV 行 + 整刀贴图保留与 .ses whole 往返 + --ses 退出码 + 高 DPI + 网页版分件几何对齐",
-  "md5": "c5944eccb8643e961b00175888f78c66",
-  "sha256": "93a0a8a946f08429df1907533db3cc5a7f936f911280b99410ed3d1f6a82fd8f"
+  "note": "0.49.0 视口黄色手柄 + 原版基准叠加 + 自定义色板 + 双击反查 UV + 自由元素贴图区多选 + 首跑公告",
+  "md5": "be5ef7c66ad136b5f07692ce21f10a7c",
+  "sha256": "b6d8761b242493fe63377bc6590f8babffa2fd5a244dc18ba01e274f14ba3bb2"
 }
