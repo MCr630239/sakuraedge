@@ -1,11 +1,11 @@
 {
-  "version": "0.56.0",
-  "url": "https://aka.doubaocdn.com/s/QjIivCFZhT",
-  "size": 16480739,
+  "version": "0.57.0",
+  "url": "https://aka.doubaocdn.com/s/fX9ZPHuJPJ",
+  "size": 16557277,
   "channel": "stable",
-  "notes": "0.56.0：把网页版最后一项外围能力「自动下载 + 校验 + 解压 + 替换安装更新」搬进原生版，并并入 12-21 晨间查 Bug 的 7 组修复。① 后台下载：WinHTTP 流式下载到 %TEMP%\\BladeForge-update\\BladeForge-update.zip（先 .part 再替换），实时统计已收字节 / 总量 / 速度；缓存包大小与摘要一致时直接复用。② 摘要校验：清单新增 md5 / sha256，下载后核对 size、md5、sha256，不符立即删包并给出实际摘要与原因。③ 内置 ZIP 解压：自写 puff 风格 inflate（store + deflate，固定 / 动态 Huffman），支持整包外再套一层根目录前缀，拒绝绝对路径与 ..，限制单条目 ≤512MB，校验解压大小，确认 BladeForge.exe 存在并预检安装目录可写。④ 替换安装：生成 apply-update.bat（UTF-8 + chcp 65001），用 tasklist / ping 等本进程退出后 xcopy 覆盖 exe / assets 再自动重启，清理 stage / zip / bat，保留 options.txt / mods-dir.txt / 工程文件。⑤ UI 与选项：更新弹层显示大小 / 摘要提示 / 下载百分比 + 20 格进度条 + 速度 / 校验中 / 解压 n/total / 就绪文件数与安装目录 / 失败原因，按钮「下载更新包 → 立即重启并安装」；信息页设置新增「启动时自动检查更新」「发现新版自动下载安装」（options.txt 共 5 项）。⑥ 安全保护：工程干净时下载就绪直接重启安装；有未保存改动时停在就绪并提示，点「立即重启并安装」第一次变 4 秒二次确认，确认后先写自动恢复快照再退出，重启点「恢复」找回；update-applied.txt 防本地清单 / 坏包导致重启循环。验证：Wine 本地清单 E2E 跑通（自动查新版 → 下载 → md5/sha256 校验 → 解压 → 退出后 bat / xcopy 覆盖 3 file(s) copied、apply.log copy-exit 0 → 自动重启，marker 更新、keep-me 保留、stage/bat 已清理，重启后显示 0.56.0 已最新且 update-applied.txt 已删）；md5 篡改清单测试报「更新包校验失败（md5 不一致…），文件已删除」且未安装；慢速下载 + 未保存改动（刃宽 10.2→10.3）测试停在就绪不退出，二次确认后写快照退出，重启出现 14:27 恢复浮条，点恢复找回 10.3，update-applied.txt 阻止同版本反复自动安装；信息页 7 项设置布局完整、切换后 options.txt 落盘；CLI 默认导出基线 OBJ 102048（79f472…）/ PNG 131406（3633b5…）/ jar bladeforge-blade1-1.0.0.jar 303261（7a538b…）/ project.bfp 139876（758f7a…），.bfp / .bfm.json / .ses 往返导出基线一致，--check-update 输出 md5/sha256。另并入晨间查 Bug 修复：工具条搜索框按按钮末尾动态收缩不压「送工坊」、坏 .bfp 预检不清空当前工程、.bfp 载入重置材质覆盖防串味、.bfm.json 预解码失败不动当前工程并清缺键旧参、.ses 先校验再复位、.ses 自由元素补写 scale、.bfm.json whole 补写 builtin、检查单按组名统计空组与 UV 组名。",
+  "notes": "0.57.0：樱刃工坊补上「出包体检」与完整出包清单，并一同发布 12-22 晨间查 Bug 的 6 组修复。① 出包体检：工坊页右下新增「出包体检」按钮，对照樱刃工坊 exporter.js 的官方 codec / 配方审计口径逐项检查——模组 ID / 刀 ID（小写字母数字下划线 ≤32）、版本号是否含引号/反斜杠/控制字符破坏 mods.toml、中文/英文名回退、攻击力 1–40 与耐久 1–800 夹取、居合技与刀光 SE 的 ResourceLocation 格式、附魔/剑型白名单、配方类型、强化/锻造台源刀为空或非法或指向自己、合成台配方材料 S/C 物品 ID、贴图几乎全透明、网格为空、自定义光壳全局覆盖 creeper_armor.png 提示；按「通过 / 警告 / 错误」列项并统计，0 错误时主按钮高亮「生成 jar」，有错可选「仍要生成 jar」，底部可「复制体检报告」。② 完整出包清单：「复制出包清单」从一行被 160 字截断的状态栏摘要改为完整清单进剪贴板（输出文件名、刀定义、版本、攻击/耐久/不毁/反色、奥义/持刀/刀光色、附魔/剑型/SE、配方类型/源刀/材料/门槛、8 组网格面数顶点、贴图尺寸、光壳是否随包、jar 条目数与逐条路径）。③ 命令行：新增 --audit-out <file>，不开界面写 UTF-8（带 BOM）体检报告；退出码 0 无错误 / 13 有错误 / 14 写报告失败，可与 --open / --import / --export 组合对拍。④ 顺带修复/优化：jar 内 README 误写锻造台配方使用 S 材料，现按实际写清固定使用 netherite_upgrade_smithing_template + netherite_ingot；更新脏工程二次确认 4 秒过期后清掉状态栏残留提示。⑤ 并入 12-22 晨间查 Bug 的 6 组修复：资源包导出直接序列化写包内 project.bfp 不再覆盖 exe 旁主工程/清快照；打开 .bfp/.bfm.json/.ses 清整刀与参数贴图缓存防串味；.bfp 载入回填 texResScale 防新建模板分辨率回退；.ses 读写 fxInJar；.ses 带参数块先重置默认值防缺键串参；帮助/检查/最近打开弹层阻断背后工坊输入、点工具条清焦点、Ctrl+B 在工坊字段生效。验证：Wine CLI 默认工程体检 0 错误 0 警告；伪造坏 .ses 报出 7 错误 4 警告返回 13，合成台填源刀与源刀指向自己各 1 警告返回 0，源刀为空的升级配方返回 13，写报告到不存在目录返回 14，带引号版本号返回 13；默认导出基线不变 OBJ 102048（79f472…）/ PNG 131406（3633b5…）/ jar 303261（7a538b…）/ project.bfp 139876（758f7a…）/ .ses 283308（a85632…）/ .bfm.json 176449（4bad74…），.ses 往返字节一致；Wine GUI 实测 0.57.0 首跑公告排版、工坊「复制出包清单」中文无乱码、体检弹层「复制体检报告」进剪贴板、弹层内「生成 jar」直接出包 303261 B。",
   "deltas": [],
-  "note": "0.56.0：自动下载校验解压替换安装更新（进度条/二次确认/崩溃恢复快照/防重装）+ 信息页两项新设置 + 12-21 晨间 7 组 Bug 修复",
-  "md5": "4e70c7555e4cae5a8273d6cdd23c6fa6",
-  "sha256": "00ff5fb4b8caf779499ad1078ff7ac2fda2b2e58d771a1d3cc53d2d1cb1fdbe7"
+  "note": "0.57.0：工坊出包体检（ID/奥义/SE/配方/贴图/光壳）+ 完整出包清单 + --audit-out + 12-22 晨间 6 组修复",
+  "md5": "c9f6d45c1b913c90d7fd337e53af4ba6",
+  "sha256": "53feb429b4707ec47b276ab1e3c160f25f15b7ea1a7cff66627d093610494edb"
 }
