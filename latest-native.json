@@ -1,11 +1,11 @@
 {
-  "version": "0.58.0",
-  "url": "https://aka.doubaocdn.com/s/KBt7tYp8li",
-  "size": 16571309,
+  "version": "0.59.0",
+  "url": "https://aka.doubaocdn.com/s/bEd284eKrT",
+  "size": 16584326,
   "channel": "stable",
-  "notes": "0.58.0：樱刃工坊补上「自定义 3×3 配方摆法」，合成台 / 强化配方不再只能套固定形状。① 工坊左栏字段下方新增「自定义 3×3 摆法」开关与九宫格：关着显示当前预设（合成台 SSS/SBS/SSC、强化 \" S \"/\"SBS\"/\" S \"），点格选中后用「空 / 刀坯 / S 材 / C 心 / 重置」填写；关着点格或点按钮会自动打开并沿用预设，重置回当前类型预设；锻造台 / 不写隐藏九宫格并保留数据。② 导出 jar 按自定义摆法写 slashblade:shaped_blade：刀坯走 B（合成台 request.name = slashblade:none，强化用源刀 ID + 击杀/精炼/耀魂门槛），主材 / 核心走 S / C，其它物品 id 或 #标签从 D 起分配 key，同种材料共用 key，连续空行空列自动裁掉；自定义摆法全空时不写 recipes/<id>.json（jar 条目自动少 1），出包弹层条目数、出包清单与 jar 内 README 同步。③ 全链路往返：.ses 与 .bfm.json 的 recipe.grid 可导入导出（含任意物品 id 与 #标签），.bfp 增写 gridon / grid 九格记住摆法；.bfp / .ses / .bfm.json 改完再导出保持形状；旧工程没有 grid 仍按预设。④ 出包体检与 --audit-out 同步检查摆法：全空报错、无刀坯报错、格内非法物品 ID 逐格报错，用到的 S/C 材料照旧校验；清单与体检显示 B/S/C 行图。验证：Wine CLI 默认导出基线全部与 0.57.0 字节一致（OBJ 102048、PNG 131406、jar 303261、.ses 283308、.bfm.json 176449；.bfp 仅多 gridon=0）；自定义 BSS/SCS/SSS 摆法导出 recipe 正确并 .ses / .bfm.json / .bfp 往返一致、.ses 往返字节一致；含 minecraft:diamond 与 #minecraft:planks 摆法裁边为 BSD/ECS/\" S \"；强化自定义摆法带源刀 request 与门槛；全空摆法 exit 13 且 jar 10 条目无 recipe；无刀坯 exit 13；Wine GUI 实测 0.58.0 首跑公告、工坊九宫格开关 / 选格 / 填空 / 重置 / 回预设、体检弹层（0 错误 0 警告）与弹层内生成 jar（303239 B，recipe pattern 正确）。",
+  "notes": "0.59.0：樱刃工坊九宫格补成完整编辑区，锻造台模板/添加物可改。① 九宫格下方新增「当前格物品」输入框，点格后可直接输入任意物品 ID 或 #标签（自动转小写、过滤空白；全选替换 / Ctrl+V / 退格走现有输入机制），特殊格显示占位提示。② 新增「整行 / 整列 / 清空 / 预设」按钮：复制选中格铺满整行/整列、一键清空 9 格、还原当前配方类型预设。③ 新增常用材料两行面板（默认 10 项照樱刃工坊 PALETTE_DEFAULT：铁锭/金锭/钻石/合金锭/木棍/烈焰棒/纸/魂灵/魂珠/木板），点一下填入选中格；「★收藏」把自定义物品存进本工程（最多 6 个，琥珀色显示，右键删收藏）；收藏随 .bfp 的 matpal= 与 .ses 根节点 materialPalette 往返。④ 配方类型切到「锻造台」时，中栏改为可编辑的「锻造模板 / 锻造添加物」（默认 netherite_upgrade_smithing_template / netherite_ingot，支持物品 ID 或 #标签，留空回默认）；导出 jar 写 recipe.template / recipe.addition（# 自动写 tag，否则写 item），README、出包清单、出包体检同步显示并校验格式，非法时报错返回 13。⑤ .ses / .bfm.json / .bfp（f11 / f12）全链路往返模板与添加物，旧工程缺键保持默认。⑥ 并入 12-23 晨间查 Bug 的 6 处修复：九宫格格子 ID 与最近打开下拉解冲突、锻造台也保留自定义摆法、关自定义开关即清空残留、未知 recipe.type 统一归一化 create、损坏整刀先清旧状态、WM_LBUTTONDBLCLK 补发点击修双击吞第二下。验证：Wine CLI 默认导出 OBJ md5 79f472fc... / PNG 3633b5d5... / jar 7a538b75... 与 0.58 基线一致；自定义锻造台 .ses（模板 #minecraft:stone_tool_materials、添加物 create:iron_sheet）导出 jar 的 template tag 与 addition item 正确，.ses / .bfm.json / .bfp 往返保留模板、添加物、摆法与 materialPalette；坏模板/空 # 体检 2 错误 exit 13；Wine GUI 实测 0.59 首跑公告、当前格输入自动小写、占位提示、常用材料点填/收藏/右键删、整行/整列铺满、清空/预设、切锻造台编辑模板与添加物、Tab 切换、保存工程、导出 .ses、出 jar 与体检弹层 0 错误 0 警告。",
   "deltas": [],
-  "note": "0.58.0：工坊自定义 3×3 配方摆法（合成台/强化九宫格编辑、shaped_blade 导出、.ses/.bfm.json/.bfp 往返、体检/清单同步）",
-  "md5": "1f42ec06502642f86260f79f35414ce4",
-  "sha256": "0877b1abee546d64419f4eef723771718e8b0b81fee38150f977b28249c20b77"
+  "note": "0.59.0：工坊九宫格完整编辑（自定义物品输入/整行整列清空预设/常用材料收藏）+ 锻造台模板添加物可改 + 并入晨间 6 处修复",
+  "md5": "80eaccc8632cdf12ba44b39e8d1f41d6",
+  "sha256": "6a1c3fc039815c61056e740323cc7099084cd3dbf139e2ff94c03d27e9625e19"
 }
