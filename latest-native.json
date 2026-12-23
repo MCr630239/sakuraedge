@@ -1,11 +1,11 @@
 {
-  "version": "0.59.0",
-  "url": "https://aka.doubaocdn.com/s/bEd284eKrT",
-  "size": 16584326,
+  "version": "0.60.0",
+  "url": "https://aka.doubaocdn.com/s/eQTbxlUv7i",
+  "size": 16624200,
   "channel": "stable",
-  "notes": "0.59.0：樱刃工坊九宫格补成完整编辑区，锻造台模板/添加物可改。① 九宫格下方新增「当前格物品」输入框，点格后可直接输入任意物品 ID 或 #标签（自动转小写、过滤空白；全选替换 / Ctrl+V / 退格走现有输入机制），特殊格显示占位提示。② 新增「整行 / 整列 / 清空 / 预设」按钮：复制选中格铺满整行/整列、一键清空 9 格、还原当前配方类型预设。③ 新增常用材料两行面板（默认 10 项照樱刃工坊 PALETTE_DEFAULT：铁锭/金锭/钻石/合金锭/木棍/烈焰棒/纸/魂灵/魂珠/木板），点一下填入选中格；「★收藏」把自定义物品存进本工程（最多 6 个，琥珀色显示，右键删收藏）；收藏随 .bfp 的 matpal= 与 .ses 根节点 materialPalette 往返。④ 配方类型切到「锻造台」时，中栏改为可编辑的「锻造模板 / 锻造添加物」（默认 netherite_upgrade_smithing_template / netherite_ingot，支持物品 ID 或 #标签，留空回默认）；导出 jar 写 recipe.template / recipe.addition（# 自动写 tag，否则写 item），README、出包清单、出包体检同步显示并校验格式，非法时报错返回 13。⑤ .ses / .bfm.json / .bfp（f11 / f12）全链路往返模板与添加物，旧工程缺键保持默认。⑥ 并入 12-23 晨间查 Bug 的 6 处修复：九宫格格子 ID 与最近打开下拉解冲突、锻造台也保留自定义摆法、关自定义开关即清空残留、未知 recipe.type 统一归一化 create、损坏整刀先清旧状态、WM_LBUTTONDBLCLK 补发点击修双击吞第二下。验证：Wine CLI 默认导出 OBJ md5 79f472fc... / PNG 3633b5d5... / jar 7a538b75... 与 0.58 基线一致；自定义锻造台 .ses（模板 #minecraft:stone_tool_materials、添加物 create:iron_sheet）导出 jar 的 template tag 与 addition item 正确，.ses / .bfm.json / .bfp 往返保留模板、添加物、摆法与 materialPalette；坏模板/空 # 体检 2 错误 exit 13；Wine GUI 实测 0.59 首跑公告、当前格输入自动小写、占位提示、常用材料点填/收藏/右键删、整行/整列铺满、清空/预设、切锻造台编辑模板与添加物、Tab 切换、保存工程、导出 .ses、出 jar 与体检弹层 0 错误 0 警告。",
+  "notes": "0.60.0：樱刃工坊补上「刀库 / 多刀工程」，并新增刀谱 HTML。① 工坊右栏新增「刀库（N 把）」：弹层列出当前工程所有刀（中文名 / 英文名 / 刀 ID，当前刀高亮），点一行切刀并同步模型、贴图、配方、摆法、附魔与材料收藏；支持「新建刀」（沿用模组 ID / 版本 / 材料收藏，自动避开已有刀 ID）、「复制当前」（整把复制并追加 副本）、「删除选中」（至少保留 1 把，删当前自动切相邻刀）。② 多刀随 .ses 一起导入导出：导入含多个 blades 节点的 .ses 全部进刀库，导出时把所有刀节点拼回一份 sakura-edge-project/1；.bfp 多刀工程写 libsel / libc / lib0.. 快照，重开恢复整个刀库；单刀仍不写这些行。③ 工坊「批量出包」/ 弹层按钮 / 命令行 --batch-jar 逐把调用出包，按 模组ID-刀ID-版本.jar 写到 exe 同目录并报告成功/失败数。④ 工坊「导出刀谱 HTML」/ 命令行 --catalog-out <file> 生成 UTF-8（带 BOM）刀谱页：总表（攻击 / 耐久 / 居合技 / 刀型 SE / 配方 / 校验）+ 逐刀卡片 + 出包检查摘要，默认 <namespace>-catalog.html。⑤ 刀库弹层支持滚轮 / ↑↓ / PgUp / PgDn 移动、Enter 切刀并关闭、Esc/点框外关闭；列表行 7000.. 与按钮 7100..7106 命中 ID 分离，修掉按钮被列表行吞掉的问题。验证：Wine CLI 默认导出 OBJ md5 79f472fc... / PNG 3633b5d5... / jar 7a538b75... / .ses 6b8006cd... 与 0.59 基线一致；双刀 .ses（无名刀 + 村正）导入重导出保留 id / zh / en / attack，--batch-jar 生成 bladeforge-blade1-1.0.0.jar 与 bladeforge-blade2-1.0.0.jar，--catalog-out 汇总 2 把刀，多刀 .bfp 重开仍为 2 把；Wine GUI 实测 0.60 首跑公告、刀库弹层、复制当前、新建刀、点行切刀、方向键 Enter 切刀、删除、导出多刀 .ses、批量出包 3 个 jar、导出刀谱 HTML 均正常。",
   "deltas": [],
-  "note": "0.59.0：工坊九宫格完整编辑（自定义物品输入/整行整列清空预设/常用材料收藏）+ 锻造台模板添加物可改 + 并入晨间 6 处修复",
-  "md5": "80eaccc8632cdf12ba44b39e8d1f41d6",
-  "sha256": "6a1c3fc039815c61056e740323cc7099084cd3dbf139e2ff94c03d27e9625e19"
+  "note": "0.60.0：工坊刀库 / 多刀工程 + 批量逐刀出包 + 刀谱 HTML 导出",
+  "md5": "043a5a64bca4e3842fdbde1d3c641c2f",
+  "sha256": "3baec73044a020f98370c35e5ab4889e296a963f4b07f074e1a25b25d97083d1"
 }
