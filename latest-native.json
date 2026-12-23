@@ -1,11 +1,11 @@
 {
-  "version": "0.60.0",
-  "url": "https://aka.doubaocdn.com/s/eQTbxlUv7i",
-  "size": 16624200,
+  "version": "0.61.0",
+  "url": "https://aka.doubaocdn.com/s/1NzwjCsb0t",
+  "size": 16618896,
   "channel": "stable",
-  "notes": "0.60.0：樱刃工坊补上「刀库 / 多刀工程」，并新增刀谱 HTML。① 工坊右栏新增「刀库（N 把）」：弹层列出当前工程所有刀（中文名 / 英文名 / 刀 ID，当前刀高亮），点一行切刀并同步模型、贴图、配方、摆法、附魔与材料收藏；支持「新建刀」（沿用模组 ID / 版本 / 材料收藏，自动避开已有刀 ID）、「复制当前」（整把复制并追加 副本）、「删除选中」（至少保留 1 把，删当前自动切相邻刀）。② 多刀随 .ses 一起导入导出：导入含多个 blades 节点的 .ses 全部进刀库，导出时把所有刀节点拼回一份 sakura-edge-project/1；.bfp 多刀工程写 libsel / libc / lib0.. 快照，重开恢复整个刀库；单刀仍不写这些行。③ 工坊「批量出包」/ 弹层按钮 / 命令行 --batch-jar 逐把调用出包，按 模组ID-刀ID-版本.jar 写到 exe 同目录并报告成功/失败数。④ 工坊「导出刀谱 HTML」/ 命令行 --catalog-out <file> 生成 UTF-8（带 BOM）刀谱页：总表（攻击 / 耐久 / 居合技 / 刀型 SE / 配方 / 校验）+ 逐刀卡片 + 出包检查摘要，默认 <namespace>-catalog.html。⑤ 刀库弹层支持滚轮 / ↑↓ / PgUp / PgDn 移动、Enter 切刀并关闭、Esc/点框外关闭；列表行 7000.. 与按钮 7100..7106 命中 ID 分离，修掉按钮被列表行吞掉的问题。验证：Wine CLI 默认导出 OBJ md5 79f472fc... / PNG 3633b5d5... / jar 7a538b75... / .ses 6b8006cd... 与 0.59 基线一致；双刀 .ses（无名刀 + 村正）导入重导出保留 id / zh / en / attack，--batch-jar 生成 bladeforge-blade1-1.0.0.jar 与 bladeforge-blade2-1.0.0.jar，--catalog-out 汇总 2 把刀，多刀 .bfp 重开仍为 2 把；Wine GUI 实测 0.60 首跑公告、刀库弹层、复制当前、新建刀、点行切刀、方向键 Enter 切刀、删除、导出多刀 .ses、批量出包 3 个 jar、导出刀谱 HTML 均正常。",
+  "notes": "0.61.0：樱刃工坊补上「单 jar 多刀合并出包」（照樱刃工坊 buildModJar）。① 工坊右栏新增「合并出包（单 jar）」：把刀库所有刀合进一个附属包 jar，不再逐刀各放一个；共享 mods.toml / pack.mcmeta / LICENSE / README / icon.png / 中英文 lang，逐刀写入 data/<ns>/slashblade/named_blades/<id>.json、data/<ns>/recipes/<id>.json 与 assets/<ns>/model/named/<modid>_<id>.obj|png。② 合并前逐把校验：所有刀必须同模组 ID / 同版本，刀 ID 合法且不重复；冲突时状态栏明确提示，不会互相覆盖；icon 与自定义光壳优先生效当前选中刀。③ 默认文件名 模组ID-N把刀-版本.jar；命令行新增 --merged-jar [输出路径]（省略写 exe 同目录，失败退出码 17）。④ 单刀导出路径与字节保持不变；合并临时 jar 用后即删。验证：Wine CLI 默认导出 OBJ md5 79f472fc... / PNG 3633b5d5... / jar 7a538b75... 与 0.60 基线一致；双刀 .ses --merged-jar 生成 538,486 B 的 bladeforge-2blades-1.0.0.jar，unzip -t 通过，含 2 份刀定义 / 2 份配方 / 2 套模型贴图与共享 mods.toml、中英文 lang、icon.png，JSON 全可解析；重复刀 ID 夹具退出码 17 且不产出 jar；--batch-jar、多刀 .bfp 往返回归正常；Wine GUI 实测 0.61 首跑公告、工坊新按钮与合并出包成功状态栏均正常。",
   "deltas": [],
-  "note": "0.60.0：工坊刀库 / 多刀工程 + 批量逐刀出包 + 刀谱 HTML 导出",
-  "md5": "043a5a64bca4e3842fdbde1d3c641c2f",
-  "sha256": "3baec73044a020f98370c35e5ab4889e296a963f4b07f074e1a25b25d97083d1"
+  "note": "0.61.0：工坊单 jar 多刀合并出包 + --merged-jar",
+  "md5": "5280dec1ada3e3b8781ef65307251614",
+  "sha256": "48e334d0a1a5751ba7419d9496c7bfffecd9bb6d49128cbcba44e041a5b8711f"
 }
