@@ -1,11 +1,11 @@
 {
-  "version": "0.61.0",
-  "url": "https://aka.doubaocdn.com/s/1NzwjCsb0t",
-  "size": 16618896,
+  "version": "0.62.0",
+  "url": "https://aka.doubaocdn.com/s/Nm93MzqgMs",
+  "size": 16624035,
   "channel": "stable",
-  "notes": "0.61.0：樱刃工坊补上「单 jar 多刀合并出包」（照樱刃工坊 buildModJar）。① 工坊右栏新增「合并出包（单 jar）」：把刀库所有刀合进一个附属包 jar，不再逐刀各放一个；共享 mods.toml / pack.mcmeta / LICENSE / README / icon.png / 中英文 lang，逐刀写入 data/<ns>/slashblade/named_blades/<id>.json、data/<ns>/recipes/<id>.json 与 assets/<ns>/model/named/<modid>_<id>.obj|png。② 合并前逐把校验：所有刀必须同模组 ID / 同版本，刀 ID 合法且不重复；冲突时状态栏明确提示，不会互相覆盖；icon 与自定义光壳优先生效当前选中刀。③ 默认文件名 模组ID-N把刀-版本.jar；命令行新增 --merged-jar [输出路径]（省略写 exe 同目录，失败退出码 17）。④ 单刀导出路径与字节保持不变；合并临时 jar 用后即删。验证：Wine CLI 默认导出 OBJ md5 79f472fc... / PNG 3633b5d5... / jar 7a538b75... 与 0.60 基线一致；双刀 .ses --merged-jar 生成 538,486 B 的 bladeforge-2blades-1.0.0.jar，unzip -t 通过，含 2 份刀定义 / 2 份配方 / 2 套模型贴图与共享 mods.toml、中英文 lang、icon.png，JSON 全可解析；重复刀 ID 夹具退出码 17 且不产出 jar；--batch-jar、多刀 .bfp 往返回归正常；Wine GUI 实测 0.61 首跑公告、工坊新按钮与合并出包成功状态栏均正常。",
+  "notes": "0.62.0：樱刃工坊刀库「追加 .ses」+ 重名刀 ID 自动改名。① 刀库弹层原「导入 .ses」改为「追加 .ses」：保留现有刀，把 .ses 里的刀逐把追加进刀库，不再整库替换；当前选中的刀保持不动。② 追加的刀统一到当前刀库的模组 ID / 版本 / 材料收藏（materialPalette）。③ 重名或同批重复的刀 ID 自动在原名后加 _2 / _3 …（超过 32 字符自动截短保留后缀）；不合法 ID 改写成唯一合法 ID；.ses 节点、modelName / textureName、配方、模型 / 贴图与中英文 lang 全部按新 ID 同步。④ 命令行新增 --append-ses <文件>（配合 --open 先打开当前刀库再追加），校验失败退出码 18 且不污染刀库。验证：Wine CLI 默认导出 OBJ md5 79f472fc... / PNG 3633b5d5... / jar 7a538b75... / .ses 6b8006cd... 与 0.61 基线一致；base + multi2 追加得到 blade1 / blade1_2 / blade2，multi2 + multi2 得到 blade1 / blade2 / blade1_2 / blade2_2，均无重复；三刀 --merged-jar 生成 773,671 B 的 bladeforge-3blades-1.0.0.jar，改名刀定义 / 模型 / 贴图 / lang 同步正确；不同 namespace/version 的 .ses 追加后统一为当前 bladeforge / 1.0.0 且合并出包通过；非法 ID Bad-ID 追加为 blade；空 blades / 坏 JSON 均退出码 18；三刀 .bfp 往返仍为 3 把；Wine GUI 实测 0.62 首跑公告、刀库追加后显示 3 把与状态栏「追加 2 把刀（重名自动改名 1 把）」、随后合并出包成功。",
   "deltas": [],
-  "note": "0.61.0：工坊单 jar 多刀合并出包 + --merged-jar",
-  "md5": "5280dec1ada3e3b8781ef65307251614",
-  "sha256": "48e334d0a1a5751ba7419d9496c7bfffecd9bb6d49128cbcba44e041a5b8711f"
+  "note": "0.62.0：刀库追加 .ses + 重名刀 ID 自动改名 + --append-ses",
+  "md5": "1708b54e3cdf2995adb970ded2ad495d",
+  "sha256": "744628d60091407dffc7396f35ab735f6688a19783a20b3460447841415f87dd"
 }
