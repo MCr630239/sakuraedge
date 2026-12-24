@@ -1,11 +1,11 @@
 {
-  "version": "0.64.0",
-  "url": "https://aka.doubaocdn.com/s/Zb2w90ZVI4",
-  "size": 16634511,
+  "version": "0.65.0",
+  "url": "https://aka.doubaocdn.com/s/E6KrVYzmEi",
+  "size": 16635998,
   "channel": "stable",
-  "notes": "0.64.0：樱刃工坊刀库支持按住行上下拖拽排序，并补齐 .bfm.json 的常用材料收藏往返。① 刀库弹层按住任意行上下拖即可排序，按鼠标所在行实时换位、可跨多行一次到位，被拖行橙色粗边框高亮；按下不再立刻切刀，松手没移动才算点击切刀，拖非当前刀时当前刀和左侧刀定义字段不跳，拖当前刀时当前选中跟着走。② 拖拽与 ↑ 上移 / ↓ 下移 / Ctrl+↑↓ 共用 shopMoveBladeTo 逻辑，批量出包、合并出包、刀谱 HTML、多刀 .ses 与 .bfp（libsel / libc）都按新顺序输出恢复；多行拖动只在按下时同步一次当前刀快照，不再每跨一行重编码贴图。③ .bfm.json 导出写入 materialPalette（最多 6 项），重新打开恢复到工坊常用材料收藏；旧 .bfm.json 没有该键按空收藏处理，网页版忽略未知键保持双向兼容。④ 弹层标题与底部提示同步说明拖动排序。验证：./build.sh 编译通过（仅既有 UNICODE warning），exe 2,758,144 B、md5 fc169ddcd8e19128793782e06ee6f90c；Wine CLI 默认导出 OBJ 79f472fc... / PNG 3633b5d5... / jar 7a538b75... / .ses 6b8006cd... 与 0.63 基线逐字节一致；materialPalette 经 .bfm.json 与 .bfp 两路往返均保留（两次 .ses md5 同为 67a9cd30be3b4794bc56e59a1173bfd2），删掉该键的旧 .bfm.json 仍正常打开且收藏为空；Wine GUI 实测 0.64 首跑公告、三刀刀库拖第 3 把到第 1 位顺序变散华/无名刀/村正且当前仍是无名刀、非当前刀拖动不切刀、单击第 1 行才切到散华、拖当前散华到末位当前跟随、再拖第 1 把到第 2 位得村正/无名刀/散华并保存 .bfp（libsel=2 / libc=3）；CLI 重开该 .bfp 刀谱与 --merged-jar 内刀定义顺序均为 blade2/blade1/blade3（合并 jar 773,552 B），--batch-jar 三把刀各自 jar 正常。",
+  "notes": "0.65.0：樱刃工坊刀库大列表操作补齐，超过 10 把刀也能顺手管理。① 边缘自动滚屏：刀库弹层按住行上下拖时，贴近列表上 / 下边缘 16px 每 110ms 自动滚一行；被拖的刀跟着换到新露出的第一 / 最后一行，松手放下；橙色粗边框高亮与拖动不切当前刀保持。拖动过程中滚轮暂时让位，避免把正在拖的行滚出视野。② 首尾快捷键：Home / End 直接选中第一 / 最后一把并自动翻页；Ctrl+Home / Ctrl+End 把选中刀直接移到刀库最前 / 最后，已经到头时状态栏提示；批量出包、合并出包、刀谱 HTML、多刀 .ses 与 .bfp 均按新顺序输出恢复。③ 修复超过 10 把时页码画在标题同一行、与右侧提示重叠：页码挪到底部右侧并显示「第 x/y 页 · 显示 a-b / n 把」，底部提示同步改为拖到边缘自动滚屏 / 快捷键说明。验证：./build.sh 编译通过（仅既有 UNICODE warning），exe 2,760,192 B、md5 bfcf3d7b0402ba2cf15d92ed7c2e5dff；Wine CLI 默认导出 OBJ 79f472fc... / PNG 3633b5d5... / jar 7a538b75... / .ses 6b8006cd... 与 0.64 基线逐字节一致；15 把刀 multi15.ses 的 Wine GUI 实测：10 行列表、页码 1/6 页显示 1-10/15 且不重叠；End 到第 15 行、Home 回第 1 行；第 2 把 Ctrl+End 移到第 15/15 把；拖第 2 把到下边缘中途第 5/6 页、松手落到第 15/15 把；末行拖到上边缘自动回第 1/6 页并落到第 1/15 把；Ctrl+Home 把当前刀从第 2 把移到第 1 把且当前跟随；保存 .bfp 后 CLI 重开 final65.ses 刀序 blade1 / blade3..15 / blade2，--merged-jar 3.5 MB 与 --catalog-out 刀谱顺序一致。",
   "deltas": [],
-  "note": "0.64.0：刀库拖拽排序 + .bfm.json 保留常用材料收藏",
-  "md5": "f94f7ba8e0cea41a1954d44c5005c624",
-  "sha256": "5fc990cedce06f313293304061e8b5e4d02494c50f112a8cc52a1e390bb75cd2"
+  "note": "0.65.0：刀库大列表拖拽边缘自动滚屏 + Home/End 首尾与 Ctrl+Home/End 移到顶底",
+  "md5": "76c9cf6d00d2d885d57ea3eb3580b970",
+  "sha256": "69942d66cce921913203cc9f9be188d273bc9483b1cf43776d4a17eea6fb4c5d"
 }
