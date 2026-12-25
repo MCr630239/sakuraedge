@@ -1,11 +1,11 @@
 {
-  "version": "0.68.0",
-  "url": "https://aka.doubaocdn.com/s/29A4DNhP13",
-  "size": 16695417,
+  "version": "0.69.0",
+  "url": "https://aka.doubaocdn.com/s/izszLKW2T9",
+  "size": 16680830,
   "channel": "stable",
-  "notes": "0.68.0：樱刃工坊刀库新增多选批量移动——每行左侧新增勾选框，Ctrl 点行加选/取消、Shift 点行按当前视图连选（普通点击行会复位起点）、Space 切换当前行、Ctrl+A 全选刀库或当前筛选结果；已选行蓝色高亮并打勾，标题右侧显示「已选 n 把 · 拖行 / ↑↓ 整组移动」，底部提示切换为多选操作说明。选 2 把以上后，「↑ 上移 / ↓ 下移」与 Ctrl+↑↓ 整体移动一位，Ctrl+Home/End 整体移到最前/最后；拖任意选中行整组跟随并支持贴边自动滚屏；未选中刀保持相对顺序、选中刀之间原有间隔保留，到达边界状态栏提示；拖动松手状态栏用总位移覆盖「第 a 把 → 第 b 把（整体±n 位）」。筛选时仍可 Ctrl/Shift/Space 多选但禁止排序（提示先清空筛选），筛选时 Shift 起点不在当前结果里只选当前行不越界；Esc 在有筛选时先清筛选保留多选，无筛选时先取消多选再关闭刀库；新建/复制/追加 .ses 清空多选，删除行后自动重映射选中下标；批量出包 / 合并出包 / 刀谱 / .bfp 按新顺序输出。验证：./build.sh 编译通过（仅既有 UNICODE warning），exe 2,868,224 B、md5 d02374ff4ef33e11389ee0b42a2d3433、sha256 c0d3bab584cc84bce37801cf0003b6f5675dd3f41628c75eca1fa1c54d86ddc1；Wine CLI 默认导出 OBJ 79f472fc... / PNG 3633b5d5... / jar 7a538b75... / .ses 6b8006cd... 与 0.67 基线逐字节一致，15 刀 --merged-jar（3,595,533 B / 67 条目 unzip -t 通过）/ --single-ses blade8（283,439 B）/ --append-ses（16 把无重复）正常；Wine GUI 实测 0.68 首跑公告与 announce-0.68.txt 标记、Ctrl 点选 2/3/4 上移、整组拖第 1 行到第 4 行并显示总位移、普通点击后 Shift 连选 rows2-5 得 4 把、Space 取消当前行、Ctrl+A 全选 15 把、非连续 Space 选中 {blade2,blade4} 后 Ctrl+End 整组下移 9 位并滚到第 6/6 页，保存 .bfp 后 CLI 重开顺序与预期一致；筛选 Muramasa 后 Ctrl+↑ 提示禁排序、Esc 先清筛选保留已选 2 把、再点上移得 blade2/blade3/blade1 并保存重开一致。",
+  "notes": "0.69.0：樱刃工坊刀库新增多选整组删除——多选 ≥2 把时「删除选中」按钮动态显示「删除 N 把」，点按钮或按 Delete 键一次性删除选中整组；一次性重建刀库、只同步一次当前刀，当前刀未被删时保持不动并随下标前移，被删时自动切到原位置之后最近的幸存刀。只选 1 把或没多选时仍按当前焦点行删一把；全选删除会被拦下并提示「刀库至少保留 1 把刀（已选 N 把，共 M 把，不能全删）」，多选保留不丢。删除后自动重算相邻焦点行、页码与筛选视图；Esc 仍先取消多选再关弹层；批量出包 / 合并出包 / 刀谱 / .bfp / .ses 按删除后的刀库输出。多选标题改为「已选 n 把 · 拖行 / ↑↓ 移动 / Del 删除」，底部多选提示补 Delete 删除。验证：./build.sh 编译通过（仅既有 UNICODE warning），exe 2,872,320 B、md5 fad7a8fb825c468aeda89c406c7286f7、sha256 15dc1188f31584a5becb504a7879e9af8cfb6c5b85df2d367d06786beb257010；Wine CLI 默认导出 OBJ 79f472fc... / PNG 3633b5d5... / jar 7a538b75... / .ses 6b8006cd... 与 0.68 基线逐字节一致，15 刀 --merged-jar（3,595,533 B unzip -t 通过）/ --batch-jar（15 个 jar）/ --single-ses blade8（283,439 B）/ --catalog-out / --append-ses（16 把无重复）正常；Wine GUI 实测 0.69 首跑公告与 announce-0.69.txt 标记，Ctrl 点选第 2/3/4 把点「删除 3 把」后剩 12 把（blade1, blade5…，当前仍 blade1，状态栏「已从刀库批量删除 3 把刀（blade2、blade3、blade4），当前 1/12」），再选第 2/3 把按 Delete 后剩 10 把（blade1, blade7…，状态栏「已从刀库批量删除 2 把刀（blade5、blade6），当前 1/10」），Ctrl+A 后按 Delete 被拦下提示「至少保留 1 把刀（已选 10 把，共 10 把，不能全删）」仍为 10 把且多选保留；Esc 取消多选后点击当前刀删除自动切到 blade8；保存 .bfp 后 CLI 重开刀序 blade1, blade7..blade15 与预期一致。",
   "deltas": [],
-  "note": "0.68.0：刀库多选批量移动（Ctrl/Shift/Space/Ctrl+A + 按钮 / 快捷键 / 拖拽整组移动）",
-  "md5": "1a6045486e88adb1f7a5058b0d8c74c6",
-  "sha256": "306a33fffa33ee2cc288ec90419d8d17e03821abba9a6eb0d1583224f86a9710"
+  "note": "0.69.0：刀库多选整组删除（删除 N 把 / Delete 键，全删保护，当前刀跟随）",
+  "md5": "06d063ee065d1058c1906e7fd3dee5ab",
+  "sha256": "1b91ddd99c189a84dbf16816596629656f21c190bae9ead4ab1ea24081c0ebee"
 }
