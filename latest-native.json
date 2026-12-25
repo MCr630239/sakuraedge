@@ -1,11 +1,11 @@
 {
-  "version": "0.66.0",
-  "url": "https://aka.doubaocdn.com/s/lsSoZNcxUc",
-  "size": 16644290,
+  "version": "0.67.0",
+  "url": "https://aka.doubaocdn.com/s/0kJbTUo6AI",
+  "size": 16651471,
   "channel": "stable",
-  "notes": "0.66.0：樱刃工坊刀库新增独立重命名弹窗，选中任意刀按 F2 或点第二排「重命名」即可同时改中文名 / 英文名 / 刀 ID（Tab 切换、Enter 确认、Esc 取消）。改刀 ID 自动转小写并只收小写字母 / 数字 / 下划线（≤32 位），为空、非法字符或与刀库其他刀重名时拒绝提交并在状态栏提示占用第几把，弹窗保留；中文名空回退英文名 / 刀 ID，英文名空回退中文名。当前刀与非当前刀都能重命名：当前刀直接更新左栏字段并重算快照，非当前刀只改写它的单刀 .ses 快照文本（id / zh / en / pack.name / modelName / textureName / 配方 source），不切当前刀、不动撤销栈、不改刀库顺序；改刀 ID 时同步模型与贴图文件名、刀包名，并把其他刀升级配方中指向旧 ID 的「源刀」引用一起更新（兼容紧凑 JSON）。重命名后单刀 .ses、多刀 .ses、合并 / 批量 jar、刀谱 HTML 与 .bfp 保存重开全链路按新名字输出。验证：./build.sh 编译通过（仅既有 UNICODE warning），exe 2,775,040 B、md5 85e9bc175e3253c1f0a79df693dd7f5d；Wine CLI 默认导出 OBJ 79f472fc... / PNG 3633b5d5... / jar 7a538b75... 与 0.65 基线逐字节一致；Wine GUI 实测 0.66.0 首跑公告、15 刀工程 multi15.ses 刀库内 F2 重命名第 2 把为 测试刀02改 / TestBlade02New / blade2new（当前仍第 1 把 blade1，左侧字段不变），第 3 把重复 ID blade2new 被拒并提示已被第 2 把使用，Esc 取消不改原值；另测当前刀重命名与源刀引用同步（blade2→blade2x 后 blade4 的 recipe.source 同步为 blade2x）；保存 .bfp 后 CLI 重开 --single-ses blade2new、--merged-jar、--catalog-out 均按新名字输出且 unzip -t 通过。",
+  "notes": "0.67.0：樱刃工坊刀库新增实时筛选——弹层标题下新增筛选输入框（控件 7112，清空 × 控件 7113），按中文名 / 英文名 / 刀 ID 实时过滤（忽略英文大小写与首尾空白），右侧显示「匹配 n / 共 m 把」，无匹配时提示按 Esc 或点 × 清空。点框或按 / 聚焦并全选，直接敲字也会自动聚焦；支持 Ctrl+A / Ctrl+V、中文输入法组字、Backspace/Delete、Ctrl+F；× 或 Esc 先清空筛选并保留弹层，再按 Esc 关闭。筛选结果支持 ↑↓ / PgUp PgDn / Home End 移动并自动滚动，Enter 切刀并关闭，F2 重命名；筛选不改刀库真实顺序且禁用上移 / 下移 / Ctrl+↑↓ / 拖拽并提示，清空后恢复。新建 / 复制当前 / 追加 .ses 自动清筛选并定位新刀，删除 / 改名后自动刷新视图落到相邻刀；单刀 .ses / 合并出包 / 导出 .ses 无筛选时同步选中回当前刀。弹层高度固定按 10 行算，筛选时标题 / 输入框 / 按钮不再跳动；拖拽命中起点随筛选行从 +44 修正为 +78。并合入 12-25 晨间修复：重命名刀 ID 时其他刀升级配方中带命名空间（模组:刀ID）的源刀引用保留前缀同步更新且不误改 slashblade:none。验证：./build.sh 编译通过（仅既有 UNICODE warning），exe 2,786,816 B、md5 9fc09f4128ea3d1712bfdd203cb8e2b6；Wine CLI 默认导出 OBJ 79f472fc... / PNG 3633b5d5... / jar 7a538b75... / .ses 6b8006cd... 与 0.66 基线逐字节一致，15 刀 --merged-jar（3,595,533 B）/ --batch-jar（15 个）/ --single-ses / --catalog-out / --append-ses / .bfp 重开 16 把及缺参退出码 22 正常；Wine GUI 实测首跑公告、筛选 7/15、9/15、1/15、0/15 与无匹配提示、粘贴中文 / 自动聚焦 / / 聚焦 / Esc 两步 / Ctrl+A / × 保持聚焦 / Home End 翻页 / Enter 切刀 / 筛选禁排序与拖拽 / F2 改名自动落位 / 复制当前与新建自动清筛选、保存 .bfp 后重开顺序一致、清筛选后拖第 3 把到第 1 行正确。",
   "deltas": [],
-  "note": "0.66.0：刀库内重命名弹窗 + 刀 ID 全链路同步",
-  "md5": "a979207e2e182d3fe9eb42e3d359cb17",
-  "sha256": "46288296af1780565eebf1a73bf31b4d0b48eac16876f7c65f1cae10569d93bf"
+  "note": "0.67.0：刀库实时筛选 + 固定弹层高度 / 拖拽命中修正（并入源刀引用修复）",
+  "md5": "614524610a2b7dde2ee83f1133ba0509",
+  "sha256": "467bcfcbd7acb23972b82e0f5b6e3dcdd9770d6f869aea763eb2d7d47925b921"
 }
