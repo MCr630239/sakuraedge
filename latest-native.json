@@ -1,11 +1,11 @@
 {
-  "version": "0.69.0",
-  "url": "https://aka.doubaocdn.com/s/izszLKW2T9",
-  "size": 16680830,
+  "version": "0.70.0",
+  "url": "https://aka.doubaocdn.com/s/rzVbMs0pes",
+  "size": 16700756,
   "channel": "stable",
-  "notes": "0.69.0：樱刃工坊刀库新增多选整组删除——多选 ≥2 把时「删除选中」按钮动态显示「删除 N 把」，点按钮或按 Delete 键一次性删除选中整组；一次性重建刀库、只同步一次当前刀，当前刀未被删时保持不动并随下标前移，被删时自动切到原位置之后最近的幸存刀。只选 1 把或没多选时仍按当前焦点行删一把；全选删除会被拦下并提示「刀库至少保留 1 把刀（已选 N 把，共 M 把，不能全删）」，多选保留不丢。删除后自动重算相邻焦点行、页码与筛选视图；Esc 仍先取消多选再关弹层；批量出包 / 合并出包 / 刀谱 / .bfp / .ses 按删除后的刀库输出。多选标题改为「已选 n 把 · 拖行 / ↑↓ 移动 / Del 删除」，底部多选提示补 Delete 删除。验证：./build.sh 编译通过（仅既有 UNICODE warning），exe 2,872,320 B、md5 fad7a8fb825c468aeda89c406c7286f7、sha256 15dc1188f31584a5becb504a7879e9af8cfb6c5b85df2d367d06786beb257010；Wine CLI 默认导出 OBJ 79f472fc... / PNG 3633b5d5... / jar 7a538b75... / .ses 6b8006cd... 与 0.68 基线逐字节一致，15 刀 --merged-jar（3,595,533 B unzip -t 通过）/ --batch-jar（15 个 jar）/ --single-ses blade8（283,439 B）/ --catalog-out / --append-ses（16 把无重复）正常；Wine GUI 实测 0.69 首跑公告与 announce-0.69.txt 标记，Ctrl 点选第 2/3/4 把点「删除 3 把」后剩 12 把（blade1, blade5…，当前仍 blade1，状态栏「已从刀库批量删除 3 把刀（blade2、blade3、blade4），当前 1/12」），再选第 2/3 把按 Delete 后剩 10 把（blade1, blade7…，状态栏「已从刀库批量删除 2 把刀（blade5、blade6），当前 1/10」），Ctrl+A 后按 Delete 被拦下提示「至少保留 1 把刀（已选 10 把，共 10 把，不能全删）」仍为 10 把且多选保留；Esc 取消多选后点击当前刀删除自动切到 blade8；保存 .bfp 后 CLI 重开刀序 blade1, blade7..blade15 与预期一致。",
+  "notes": "0.70.0：樱刃工坊刀库多选新增「仅留选中」——多选 ≥2 把后点第二排「仅留选中」，只保留选中的刀、其余一次删掉；保留刀按原顺序排列，当前刀未被保留时自动切到原位置之后最近的保留刀；少于 2 把 / 全选 / 筛选时给出提示。筛选激活时多选标题与状态栏标明「已选 N 把（含 M 把未显示）」，选中里含筛选隐藏刀时点「删除 N 把」或按 Delete 会拦下并提示先按 Esc 清空筛选，避免误删看不见的刀。并入 12-26 晨间修复：多选整组拖到刀库首 / 尾边界松手不再被当成点击清空多选；单删后焦点停在原刀不再后漂；多选焦点移出选中集合后上移 / 下移与 Ctrl+方向键也能整组移动。验证：./build.sh 编译通过（仅既有 UNICODE warning），exe 2,877,440 B、md5 ae8251b08f83a1c7f9ee1b948a69669c、sha256 946116f2bfa6bb080a04acf173f2425ce2d1356b678b5576025175a3540efffe；Wine CLI 默认导出 OBJ 79f472fc... / PNG 3633b5d5... / jar 7a538b75... / .ses 6b8006cd... 与 0.69 基线一致，15 刀 --merged-jar（3,595,597 B unzip -t 通过）/ --save / --single-ses / --catalog-out / --audit-out 正常；Wine GUI 实测 0.70 首跑公告与 announce-0.70.txt 标记，15 刀多选 2/5 后筛选 blade2 显示「已选 2 把（含 1 把未显示）」，点删除 2 把与仅留选中均按筛选保护拦下；Esc 清筛选保留多选后仅留选中得 blade2 / blade5（当前 1/2），重开 15 刀在未选当前刀 blade1 时仅留得 blade2 并自动切到 blade2；无选中 / 全选提示正常；Ctrl+S 保存 .bfp 后 CLI 重开刀序 blade2 / blade5，合并包 538,434 B，刀谱只含两把。",
   "deltas": [],
-  "note": "0.69.0：刀库多选整组删除（删除 N 把 / Delete 键，全删保护，当前刀跟随）",
-  "md5": "06d063ee065d1058c1906e7fd3dee5ab",
-  "sha256": "1b91ddd99c189a84dbf16816596629656f21c190bae9ead4ab1ea24081c0ebee"
+  "note": "0.70.0：刀库多选「仅留选中」+ 筛选隐藏项保护 + 多选拖动/焦点修复",
+  "md5": "0e8993bbab4df889cfc485a856636fae",
+  "sha256": "97e345f799f86c9f7da71353106a3da33d00a44cc401a29af1b6eb636063bf0d"
 }
