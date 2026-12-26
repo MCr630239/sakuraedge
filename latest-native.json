@@ -1,11 +1,11 @@
 {
-  "version": "0.71.0",
-  "url": "https://aka.doubaocdn.com/s/NUXbG4gW5J",
-  "size": 16689035,
+  "version": "0.72.0",
+  "url": "https://aka.doubaocdn.com/s/rtoKkNMOg7",
+  "size": 16712527,
   "channel": "stable",
-  "notes": "0.71.0：樱刃工坊刀库多选新增「选中 .ses」与「选中出包」——多选至少 2 把后只导出 / 合并出包选中的刀，按刀库顺序；选中 .ses 默认 <模组ID>-<N>blades-selected.ses，根节点刀包名跟随第一把选中刀，重开再导出逐字节一致；选中出包默认 <模组ID>-<N>blades-<版本>.jar，共用 mods.toml / lang / icon，逐刀写刀定义 / 配方 / 模型 / 贴图。选中少于 2 把提示先多选；筛选时有隐藏选中项会拦下并提示按 Esc 清空筛选后再操作，筛选无隐藏项时允许导出。验证：./build.sh 编译通过（仅既有 UNICODE warning），exe 2,887,168 B、md5 f97c3c7926921c83a5dbe1da86efebd9、sha256 a0838568e51a63130c02d1282de74186950e5dcf6142402d1a20c14bd4689b27；Wine CLI 默认导出 OBJ 79f472fc... / PNG 3633b5d5... / jar 7a538b75... / .ses 6b8006cd... 与 0.70 基线一致，15 刀 --merged-jar 3,595,597 B / --single-ses / --catalog-out / --audit-out / --save 正常；Wine GUI 实测 0.71 首跑公告与 announce-0.71.txt 标记，15 刀 Ctrl 多选第 2/5 把导出 bladeforge-2blades-selected.ses（566,634 B，md5 2638986dca34de3dff2226c48e5d137a，根 pack.name=测试刀02 刀包，blades=blade2/blade5，CLI 重开导出逐字节一致），选中出包生成 bladeforge-2blades-1.0.0.jar（538,434 B，md5 142b201e9186ecd31278a8fea0927878，只含 blade2/blade5，unzip -t 通过，与 CLI --merged-jar 输出 md5 相同）；筛选 blade2 时隐藏 1 把，两按钮均拦下并提示 Esc 清空筛选；改筛 blade 无隐藏时选中 .ses 可正常打开保存框。",
+  "notes": "0.72.0：樱刃工坊刀库新增悬停信息卡——鼠标停在刀库某一行，弹层右侧（空间不够放左侧）显示该刀信息：中文名 / 英文名 / 刀 ID、序号、攻击力、耐久（不毁标注）、居合技、刀型、SE、附魔、配方（合成 / 强化 / 锻造台 / 不写）；数据直接读自这把刀的 .ses 快照，含未保存改动，快照损坏会标出原因；卡片自动避开工具栏与底部状态栏、不压弹层边框，筛选后同样显示，拖动排序 / 重命名弹窗打开时隐藏，鼠标移出列表即收起。验证：./build.sh 编译通过（仅既有 UNICODE warning），exe 2,898,944 B、md5 e1389d6d509a3c37f4f2e50ed3237ce5、sha256 9aae04d1431bcda9669ce0906c2d81eaf585e7435fae06d548d08105bfd55e4a；Wine CLI 默认导出 OBJ 79f472fc... / PNG 3633b5d5... / jar 7a538b75... / .ses 6b8006cd... 与 0.71 基线逐字节一致，15 刀 --merged-jar 3,595,616 B / unzip -t 通过；Wine GUI 实测 0.72 首跑公告与 announce-0.72.txt 标记，打开 15 刀 multi15.ses 进工坊刀库，悬停第 2 行弹「测试刀02 / 第 2 / 15 把 · blade2 · TestBlade02 / 攻击力 9.0 / 耐久 92 / 居合技 slashblade:void_slash / 配方 合成 · slashblade:proudsoul_crystal + 刀芯 slashblade:proudsoul_trapezohedron」，悬停第 5 行「测试刀05 / 攻击力 12.0 / 耐久 95」；筛选 blade15 后悬停唯一结果弹「测试刀15 / 第 15 / 15 把 · blade15 / TestBlade15 / 攻击力 22.0 / 耐久 105」，卡片贴弹层右侧 x≈1008..1232 不压边框，鼠标移出列表卡片收起。",
   "deltas": [],
-  "note": "0.71.0：刀库多选「选中 .ses」+「选中出包」+ 筛选隐藏项保护",
-  "md5": "a0c6d9cf2a7e80db33b37b09e26d0601",
-  "sha256": "fb8e380d751bc7f06590496161c81359424f1bcc86100ae6b10a141e8b806ff8"
+  "note": "0.72.0：刀库悬停信息卡（攻击 / 耐久 / 居合技 / 刀型 / SE / 附魔 / 配方）",
+  "md5": "24bd6ee7a6bf9c2e8639fd4c1b8b3f79",
+  "sha256": "1aec3843d4000fe429697c666f87d627860c348fd6ae4b28efa8efba959bc4ba"
 }
