@@ -1,11 +1,11 @@
 {
-  "version": "0.73.0",
-  "url": "https://aka.doubaocdn.com/s/gJIBI8nDKU",
-  "size": 16701709,
+  "version": "0.74.0",
+  "url": "https://aka.doubaocdn.com/s/NlMgsFOLrX",
+  "size": 16705622,
   "channel": "stable",
-  "notes": "0.73.0：樱刃工坊刀库多选「批量属性」——多选至少 1 把后点弹层第三排「批量属性」，弹窗填攻击力（1–40）/ 耐久（1–800），留空 = 不改；Tab 切换、Enter 应用、Esc 取消、Ctrl+A/Ctrl+V；只改选中的刀，当前刀同步左栏与悬停信息卡，其余只更新 .ses 快照，不切当前刀、不动撤销栈；筛选时有隐藏选中项会先拦下，提示 Esc 清空筛选后再改。并入 12-27 晨间 4 处修复（打开刀库前同步当前编辑字段、换工程清理刀库多选/筛选/拖动状态、多选整组移动后 Shift 锚点按重排映射、悬停信息卡超长标题/副标题用 ... 截断）。验证：./build.sh 编译通过（仅既有 UNICODE warning），exe 2,910,208 B、md5 6e72c85ae7bc8b702cbd4dec95737103、sha256 b6f023930c6b1db5a08b9a42f1955f185b4eee88dbf707664a43af30ffda73a9；Wine CLI 默认导出 OBJ 79f472fc... / PNG 3633b5d5... / jar 7a538b75... / .ses 6b8006cd... 与 0.72 基线逐字节一致，15 刀 --merged-jar 3,595,616 B / unzip -t 通过、--single-ses blade8 283,440 B、--catalog-out 15,893 B、--append-ses 16 把无重复、--audit-out 0 错误 0 警告；Wine GUI 实测 0.73 首跑公告与 announce-0.73.txt，打开 15 刀 multi15.ses 进刀库，Ctrl 多选第 2/3/4 把点批量属性，空表单 Enter 提示补填、攻击 99 拦下提示 1–40，填攻击 25/耐久 120 应用后状态栏「已批量修改选中的 3 把刀：攻击力 25、耐久 120」，悬停第 2 行信息卡显示攻击力 25.0 / 耐久 120；再把当前第 1 把加入多选只填耐久 150，左栏攻击 8 / 耐久 150，状态栏「已批量修改选中的 4 把刀：耐久 150」；筛选 blade2 后点批量属性被拦并提示含 3 把隐藏选中项；保存 .bfp 后 CLI 重开 blade1 8/150、blade2..4 25/150、blade5 保持 12/95，合并 jar 内 blade2.json 为 attack_base 25 / max_damage 150。",
+  "notes": "0.74.0：樱刃工坊刀库多选「批量属性」扩到四项——攻击力（1–40）/ 耐久（1–800）/ 居合技 / 刀光 SE，留空 = 不改；居合技填一个 ResourceLocation（自动转小写，缺冒号/带分隔符拦下；当前刀命中预设高亮预设，否则落自定义写左栏）；刀光 SE 多个用逗号/分号/空格分隔（最多 8 项，去重并逐项校验）；Tab 在四项循环、Enter 应用、Esc 取消；当前刀同步左栏/奥义面板/悬停信息卡，其余刀只改 .ses 快照（先改副本再提交，失败不留半截）；筛选隐藏选中项保护照旧。验证：./build.sh 编译通过（仅既有 UNICODE warning），exe 2,917,376 B、md5 f815de06c5977067cb45df7ba21279f8、sha256 440edfd10fc0e31c75f2c20fdf8361d03e3edf7d6b2aa2c3afa3ad44201c6231；Wine CLI 默认导出 OBJ 79f472fc... / PNG 3633b5d5... / jar 7a538b75... / .ses 6b8006cd... 与 0.73 基线逐字节一致，15 刀 --merged-jar 3,595,616 B / unzip -t 通过、--batch-jar 15 个 jar、--single-ses blade8 283,440 B、--append-ses 16 把唯一、修改后工程 --audit-out 0 错误 0 警告；Wine GUI 实测 0.74 首跑公告与 announce-0.74.txt，Ctrl 多选第 2/3/4 把打开批量属性：空表单 Enter 提示补填，居合技 VoidSlash 自动转小写后因缺冒号被拦，SE 含非法项被拦；填攻击 25 / 耐久 120 / 居合技 mymod:wave_slash / 刀光 SE 两项应用后悬停第 2 行显示 25.0 / 120 / mymod:wave_slash / 两项 SE；加入当前第 1 把只填居合技 slashblade:judgement_cut 与刀光 SE slashblade:circle_slash，左栏攻击 8 / 耐久 91 不变、奥义面板高亮断罪、SE 显示 circle_slash；保存 project.bfp 后 CLI 重开 blade1 8/91、blade2..4 25/120，四把 slashArt=slashblade:judgement_cut、effects=[slashblade:circle_slash]，blade5 保持 12/95 不变，合并 jar 通过。",
   "deltas": [],
-  "note": "0.73.0：刀库多选批量属性（攻击 / 耐久，留空不改）+ 并入晨间 4 修复",
-  "md5": "df933c1c5c4e0233b894b87b536e572c",
-  "sha256": "f7decfd89de00f3cb13b6f49cf9fcf681c5cddc16d7ef6e3b1cf11ce7d9b908a"
+  "note": "0.74.0：刀库批量属性扩展到居合技 + 刀光 SE（四项，留空不改）",
+  "md5": "7814b1b098033169bf31f97c464afd75",
+  "sha256": "df51326e033e0bc501096cf46672795d6dfd9accb6117021151807b7feba6778"
 }
