@@ -1,11 +1,11 @@
 {
-  "version": "0.74.0",
-  "url": "https://aka.doubaocdn.com/s/NlMgsFOLrX",
-  "size": 16705622,
+  "version": "0.75.0",
+  "url": "https://aka.doubaocdn.com/s/8tRo8D3YTZ",
+  "size": 16716379,
   "channel": "stable",
-  "notes": "0.74.0：樱刃工坊刀库多选「批量属性」扩到四项——攻击力（1–40）/ 耐久（1–800）/ 居合技 / 刀光 SE，留空 = 不改；居合技填一个 ResourceLocation（自动转小写，缺冒号/带分隔符拦下；当前刀命中预设高亮预设，否则落自定义写左栏）；刀光 SE 多个用逗号/分号/空格分隔（最多 8 项，去重并逐项校验）；Tab 在四项循环、Enter 应用、Esc 取消；当前刀同步左栏/奥义面板/悬停信息卡，其余刀只改 .ses 快照（先改副本再提交，失败不留半截）；筛选隐藏选中项保护照旧。验证：./build.sh 编译通过（仅既有 UNICODE warning），exe 2,917,376 B、md5 f815de06c5977067cb45df7ba21279f8、sha256 440edfd10fc0e31c75f2c20fdf8361d03e3edf7d6b2aa2c3afa3ad44201c6231；Wine CLI 默认导出 OBJ 79f472fc... / PNG 3633b5d5... / jar 7a538b75... / .ses 6b8006cd... 与 0.73 基线逐字节一致，15 刀 --merged-jar 3,595,616 B / unzip -t 通过、--batch-jar 15 个 jar、--single-ses blade8 283,440 B、--append-ses 16 把唯一、修改后工程 --audit-out 0 错误 0 警告；Wine GUI 实测 0.74 首跑公告与 announce-0.74.txt，Ctrl 多选第 2/3/4 把打开批量属性：空表单 Enter 提示补填，居合技 VoidSlash 自动转小写后因缺冒号被拦，SE 含非法项被拦；填攻击 25 / 耐久 120 / 居合技 mymod:wave_slash / 刀光 SE 两项应用后悬停第 2 行显示 25.0 / 120 / mymod:wave_slash / 两项 SE；加入当前第 1 把只填居合技 slashblade:judgement_cut 与刀光 SE slashblade:circle_slash，左栏攻击 8 / 耐久 91 不变、奥义面板高亮断罪、SE 显示 circle_slash；保存 project.bfp 后 CLI 重开 blade1 8/91、blade2..4 25/120，四把 slashArt=slashblade:judgement_cut、effects=[slashblade:circle_slash]，blade5 保持 12/95 不变，合并 jar 通过。",
+  "notes": "0.75.0：樱刃工坊刀库「批量属性」从四项扩到八项——攻击力（1–40）/ 耐久（1–800）/ 居合技 / 刀光 SE / 持刀姿势 / 刀光色 / 剑型 / 附魔，全部留空 = 不改。持刀姿势支持 ninja/default/rninja/katana/none、中文关键词或 1–5；刀光色支持 #rrggbb（匹配工坊 8 个预设色）或 1–8；剑型支持妖刀/附魔光泽/封印/千杀或 bewitched/enchanted/sealed/fierceredge，逗号/分号/空格/顿号分隔，none 清空；附魔支持中文名或英文 id 的「名称=等级」多项（1–10），none 清空。选中当前刀时同步左栏、奥义/SE、持刀按钮、刀光色板、剑型与附魔；非当前刀只在 .ses 快照副本上原子改写 carry/summonColor/types/enchants。修复悬停信息卡「附魔」因对象数组误用字符串拼接而一直显示「—」，现输出「锋利 Lv5 · 耐久 Lv3」，并新增显示持刀与刀光色栏。验证：./build.sh 编译通过（仅既有 UNICODE warning），exe 2,940,928 B、md5 f22d0cc6498c7be799a04b3371b66740、sha256 312a0eb6e662ccc90b9d983ad67d333c6f4ebb66b2047378efe8a0727159a09d；Wine CLI 默认导出 OBJ 79f472fc... / PNG 3633b5d5... / jar 7a538b75... / .ses 6b8006cd... 与 0.74 基线逐字节一致；Wine GUI 实测首跑公告与 announce-0.75.txt，空表单提示、非法持刀 abc 拦下，多选第 2/3 把设攻击 15 / 耐久 120 / 持刀 ninja / 刀光色 #35d0be / 剑型 bewitched,enchanted / 附魔 sharpness=5,unbreaking=3 后悬停卡显示持刀、刀光色、剑型与「锋利 Lv5 · 耐久 Lv3」；切当前刀字段同步，保存 project.bfp 后 CLI 重开 blade2/blade3 字段正确；再对当前 blade2 + blade3 设刀光色 4 / 剑型 none / 附魔 looting=2，重开 blade2/blade3 为 #d6b25a / [] / looting:2 且 blade1 不变；最终工程 --merged-jar 3,595,757 B（unzip -t 通过）/ --batch-jar 15 个 jar / --audit-out 0 错误 0 警告。",
   "deltas": [],
-  "note": "0.74.0：刀库批量属性扩展到居合技 + 刀光 SE（四项，留空不改）",
-  "md5": "7814b1b098033169bf31f97c464afd75",
-  "sha256": "df51326e033e0bc501096cf46672795d6dfd9accb6117021151807b7feba6778"
+  "note": "0.75.0：刀库批量属性扩到八项（新增持刀/刀光色/剑型/附魔）+ 悬停信息卡补全",
+  "md5": "39c8e00e73e2aa5b9bee44caf1c04983",
+  "sha256": "86e002cc3e42b5e326a876c5675a2bbfd58bab9cf59f708ffa5795393f9da180"
 }
