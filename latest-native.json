@@ -1,11 +1,11 @@
 {
-  "version": "0.76.0",
-  "url": "https://aka.doubaocdn.com/s/dAx6InwIlb",
-  "size": 16724913,
+  "version": "0.77.0",
+  "url": "https://aka.doubaocdn.com/s/TLgbPzQ21b",
+  "size": 16762508,
   "channel": "stable",
-  "notes": "0.76.0：合并出包补上逐刀图标 / 光壳归档，刀谱补上逐刀预览图。合并 jar 新增 assets/<模组ID>/bladeforge/icons/<刀ID>.png（逐刀 128×128 成品图，与单刀 jar icon.png 同源）、fx/<刀ID>.png（有自定义光壳才写）与 blades.json 清单（记录 sharedIcon / sharedEffect / sharedEffectFrom / distinctEffectCount / 每把刀的 icon 与 fx）；游戏内仍共用一张 icon.png 与 creeper_armor.png（Forge / SlashBlade 固定路径），共享光壳优先取当前刀，否则取第一把带自定义光壳的刀，并在清单与包内 README.txt 标明来源。刀谱 HTML 逐刀卡片显示 128×128 内嵌预览图，渲染时临时借用 App 状态并完整还原撤销栈 / 重做栈 / 部件聚焦 / 选中附加项 / 材料收藏，导出刀谱后 Ctrl+Z 仍能撤销导出前编辑。验证：./build.sh 编译通过（仅既有 UNICODE warning），exe 2,957,312 B、md5 c3109eb60b84c9687ac72f71e1a27c16、sha256 066f60b98e32daf8048b0ba4cb256b3318b873f007fb0b633a8e3e7f7eadbb27；Wine CLI 默认导出 OBJ 79f472fc... / PNG 3633b5d5... / jar 7a538b75... 与 0.75 基线逐字节一致；15 刀 multi15.ses --merged-jar 4,587,999 B（83 条目、md5 e5ffb872ea8c5ea493fc05a79ee29573、unzip -t 通过）/ --batch-jar 15 个 jar / --audit-out 0 错误 0 警告；三刀异模异光壳夹具 --merged-jar 992,845 B：3 张逐刀图标 md5 各不相同、归档 2 张光壳原图、blades.json 记 sharedEffectFrom=blade2 / distinctEffectCount=2，共享 creeper_armor 像素为品红；--catalog-out 268,418 B 含 3 个预览图且导出前后 .ses 重导 md5 一致；--batch-jar 3 个单刀 jar 各自带对应 icon（blade1 11 条目无光壳，blade2/blade3 各 12 条目带各自光壳）。Wine GUI 实测 0.76 首跑公告与 announce-0.76.txt、工坊页底部新提示；点「导出刀谱 HTML」状态栏「bladeforge-catalog.html（1 把刀，89 KB）」；建模页刀身长度 253→256 后导出刀谱再 Ctrl+Z 仍回到 253。",
+  "notes": "0.77.0：樱刃工坊刀库新增「全库体检」。刀库第三排新增全库体检按钮，不切当前刀、不动撤销栈，直接读每把刀 .ses 快照逐把检查：刀 ID 合法性与重复、中英文名、攻击 1–40 / 耐久 1–800、居合技与刀光 SE、剑型 / 附魔 8 种预设（等级 1–10）/ 持刀姿势 / 召唤刀光色、主贴图与自定义光壳 PNG、模型数据、配方（合成 / 强化 / 锻造台 / 不写；自定义 3×3 必须含刀坯且 S/C 合法；源刀不能为空 / slashblade:none / 指向自己；模板 / 添加物 / 门槛范围）以及共享模组 ID / 版本格式。报告按通过 / 警告 / 错误汇总并逐条列明细，可滚动查看并一键「复制全库报告」。命令行新增 --lib-audit-out <file> 写全库体检报告（退出码 0 / 13 / 14），可与 --audit-out / --catalog-out 组合。验证：./build.sh 编译通过（仅既有 UNICODE warning），exe 3,004,928 B、md5 9482484249e43dc52ea7c98db875a9d9、sha256 89dd8384eeaf19598dd23238cc75b31d94a6bbe5139adc6aa3e7d32f7931cbb0；默认导出 jar/OBJ/PNG/.ses 与 0.76 基线逐字节一致，15 刀 multi15.ses --merged-jar 4,587,999 B（md5 e5ffb872ea8c5ea493fc05a79ee29573）；Wine CLI 15 刀全库体检 0 错误 0 警告、三刀夹具带光壳提示、构造坏工程 10 错误 11 警告退出码 13、写失败退出码 14、与 --audit-out/--catalog-out 组合正常。Wine GUI 实测 0.77 首跑公告、刀库第三排新按钮、15 刀全库体检弹层与复制报告、3 刀错误工程分页滚动与状态栏统计均正常。",
   "deltas": [],
-  "note": "0.76.0：合并包逐刀图标 / 光壳归档 + 刀谱逐刀预览图（撤销栈保持）",
-  "md5": "f70b0d759c50bf1d0265fc42dd20d175",
-  "sha256": "0c723da124b51ddeb4d707e0b174da28a475a7f7b33fc305db5a6cc2d258b9ef"
+  "note": "0.77.0：樱刃工坊刀库「全库体检」+ --lib-audit-out 全库报告",
+  "md5": "d806c3d4fa4283aca5011e93ebc1d761",
+  "sha256": "fee44c3936d3a7e6040cc0c86c47bf4c28ae9b1339bfa20d93117d23edd3453d"
 }
