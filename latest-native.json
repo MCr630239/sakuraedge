@@ -1,11 +1,11 @@
 {
-  "version": "0.86.0",
-  "url": "https://aka.doubaocdn.com/s/mYKjLn5jcP",
-  "size": 16792565,
+  "version": "0.87.0",
+  "url": "https://aka.doubaocdn.com/s/Iies5JgHyX",
+  "size": 16797953,
   "channel": "stable",
-  "notes": "0.86.0：命令行 --save 支持可选输出路径——--save <输出.bfp> 保存到指定路径，省略路径或后接其它开关时仍写 exe 同目录 project.bfp；指定路径保存同样标记已保存、清掉崩溃快照，状态栏显示真实落盘文件名；路径为空 / 目录不存在 / 写入不完整返回退出码 20。验证：编译通过，exe 3,092,480 B、md5 cfb001ad525ddb772c6b299be828bf26、sha256 f458c5ac425aaddf4cd217dc30436590d3c81b8acce18ba0d6e8c84083248644；默认 OBJ md5 79f472fc... / PNG 3633b5d5... / jar 7a538b75... 与 0.85 基线一致；--save out/custom.bfp 与默认 project.bfp 及 0.85 旧版输出逐字节一致（966bdf4b...）；--fix-lib --save out/fixed.bfp 回读 0 错误 / 1 警告；无效目录退出码 20；15 刀合并包 4,587,999 B md5 e5ffb872... unzip -t 通过；Wine GUI 首跑公告「更新公告 · 0.86.0」与 announce-0.86.txt 正常。",
+  "notes": "0.87.0：全库体检补 UV 渲染检查——刀库每把刀按单刀 jar icon.png 同一条软件光栅路径渲染 128×128 并统计可见像素，报告新增「图标渲染 128×128 · 可见 N%」；可见 0 报错误「图标渲染全空」，可见 <0.5% 报警告「图标渲染几乎空白」；模型 OBJ 的 vt 需为两个有限数字，缺项/非数字/nan/inf 告警并给首个问题行号；渲染检查只针对贴图与模型通过的刀，临时借用界面状态并在结束后恢复当前刀、字段、材料收藏、撤销/重做栈、部件焦点与选中附加项，不改刀库快照。验证：编译通过，exe 3,098,112 B、md5 9a70817c842deae6fc6c1c06d5fd47c5、sha256 fa766632607973f8a79b803b45a5cce1513b9e92e377abfe3c7ff198b0eb3c26；Wine CLI project2.bfp 15 把全通过（各 2.0% 可见），zerorender.ses 退出码 13 报全空，uvbad.bfp 1 条 vt 警告，bad2 --fix-lib 0 错误/1 警告；默认导出与 0.86 同夹具逐字节一致（OBJ 79f472fc...、PNG 3633b5d5...、jar 70f1087f...、--save 966bdf4b...、.ses dbc45b26...）；15 刀合并包 4,587,999 B md5 e5ffb872... unzip -t 通过；Wine GUI 首跑公告「更新公告 · 0.87.0」与 announce-0.87.txt、全库体检弹层显示可见 2.0% 正常。",
   "deltas": [],
-  "note": "0.86.0：命令行 --save 支持可选输出路径",
-  "md5": "beff7073d485f21ec28d8fba31c6e4ed",
-  "sha256": "fa6f367a08f071bcc0cf407671008a0dbc657f812866324a6636ccf84246a2b9"
+  "note": "0.87.0：全库体检补 UV 渲染检查与 vt 数值校验",
+  "md5": "d8096d7fe715dfa924b3348cfddf17ed",
+  "sha256": "a254c25f1a8c435b933fdf5d7e30cf99613585658f12ccbcf6514c283193b113"
 }
