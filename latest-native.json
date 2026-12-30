@@ -1,11 +1,11 @@
 {
-  "version": "0.85.0",
-  "url": "https://aka.doubaocdn.com/s/jOVwacBswT",
-  "size": 16792305,
+  "version": "0.86.0",
+  "url": "https://aka.doubaocdn.com/s/mYKjLn5jcP",
+  "size": 16792565,
   "channel": "stable",
-  "notes": "0.85.0：全库体检一键修复补坏贴图 / 坏模型 / 坏光壳——主贴图 CRC 失败 / 截断 / 解码失败 / 过小回退 128×256 默认模板；坏模型优先用有效 whole.text 恢复，否则回退默认参数刀 OBJ 并清掉坏 whole；坏自定义光壳清为 null。验证：编译通过，exe 3,091,456 B、md5 9777122720d84102158625cf71d1e92a、sha256 97ef11a4dfb1aca24e2de29d76d2a859d45a64e2a2e26a705b9648fc8d10df51；默认 OBJ/PNG/jar 与 0.84 一致；15 刀合并包 4,587,999 B md5 e5ffb872...；bad2 一键修复 10/11 -> 0/1（仅剩未知附魔），badpng / objbad / objshort 0/0，noface 0/1；Wine GUI 实测 0.85 公告、一键修复 18 项含「坏贴图回退 1」、复查 0 错误 / 1 警告。",
+  "notes": "0.86.0：命令行 --save 支持可选输出路径——--save <输出.bfp> 保存到指定路径，省略路径或后接其它开关时仍写 exe 同目录 project.bfp；指定路径保存同样标记已保存、清掉崩溃快照，状态栏显示真实落盘文件名；路径为空 / 目录不存在 / 写入不完整返回退出码 20。验证：编译通过，exe 3,092,480 B、md5 cfb001ad525ddb772c6b299be828bf26、sha256 f458c5ac425aaddf4cd217dc30436590d3c81b8acce18ba0d6e8c84083248644；默认 OBJ md5 79f472fc... / PNG 3633b5d5... / jar 7a538b75... 与 0.85 基线一致；--save out/custom.bfp 与默认 project.bfp 及 0.85 旧版输出逐字节一致（966bdf4b...）；--fix-lib --save out/fixed.bfp 回读 0 错误 / 1 警告；无效目录退出码 20；15 刀合并包 4,587,999 B md5 e5ffb872... unzip -t 通过；Wine GUI 首跑公告「更新公告 · 0.86.0」与 announce-0.86.txt 正常。",
   "deltas": [],
-  "note": "0.85.0：全库体检一键修复补坏贴图 / 坏模型 / 坏光壳",
-  "md5": "e63ad3f5e85733fc9de7c30ec8e69213",
-  "sha256": "82f48ed0b6832ee1dc3ae149fe34247094805aa59917d35cf1602c6826994719"
+  "note": "0.86.0：命令行 --save 支持可选输出路径",
+  "md5": "beff7073d485f21ec28d8fba31c6e4ed",
+  "sha256": "fa6f367a08f071bcc0cf407671008a0dbc657f812866324a6636ccf84246a2b9"
 }
