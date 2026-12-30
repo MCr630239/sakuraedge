@@ -1,11 +1,11 @@
 {
-  "version": "0.83.0",
-  "url": "https://aka.doubaocdn.com/s/A97HSdnmhG",
-  "size": 16795012,
+  "version": "0.84.0",
+  "url": "https://aka.doubaocdn.com/s/Impx6RwXPF",
+  "size": 16784701,
   "channel": "stable",
-  "notes": "0.83.0：全库体检一键修复补缺失数组 + 当前刀修复保留撤销栈 + 载入文件名修复——enchants/types/effects 缺失报 3 条警告并自动补 []；当前刀被一键修复时保留撤销/重做栈、部件聚焦、选中附加项与材料收藏；打开 .bfp 状态栏显示实际文件名不再固定 project.bfp。验证：编译通过，exe 3,061,760 B、md5 ccf8ea1f3fc02637140819f18ca96e3d、sha256 f9e399ff692fbe3fe5f739b84e7c791254726ec77a521b6db6ee4f8e86ab022b；默认 OBJ/PNG/jar/.ses 与 0.82 基线一致；缺失数组夹具 26 错误 23 警告 -> 0 错误 1 警告且幂等；Wine GUI 实测 0.83 公告、非法 ID 当前刀一键修复 52 项、Ctrl+Z 仍可撤销、状态栏显示实际文件名。",
+  "notes": "0.84.0：全库体检一键修复补源刀链路 + 多刀快照导出修复——升级/锻造台缺源刀、非法或自引用时自动回退到刀库另一把刀（单刀时转合成台并清空源刀）；重复/非法刀 ID 改名后跨刀 source 引用同步；修复多刀 .bfp 紧凑快照导出 .ses 只剩当前刀；导出 .ses 状态栏显示真实文件名与刀数。验证：编译通过，exe 3,075,584 B、md5 a5335e99c0e1d4d3d9bc6ea552e23b53、sha256 52be9ad41841d1bff3eade799149ab96f311df9abf920c2acd2b7655afd78ab6；默认 OBJ/PNG/jar/.ses 与 0.83 基线一致；15 刀合并包 4,587,999 B md5 e5ffb872...；bad2 一键修复 10/11 -> 1/1 且导出 3 刀；bad0/selftwo 归零；Wine GUI 实测 0.84 公告、全库体检「一键修复 1 项」源刀回退 1 与复查 0/0。",
   "deltas": [],
-  "note": "0.83.0：全库体检一键修复补缺失数组 + 保留当前刀撤销栈 + 载入文件名修复",
-  "md5": "2a4a37821d85bc688617c88142c6dcea",
-  "sha256": "66b3920afb51457e6cc25f1ffa9c7ae4eb711704d3c86376ef8575c2eff92c34"
+  "note": "0.84.0：全库体检一键修复补源刀链路 + 多刀快照导出修复",
+  "md5": "2008d6afcdf8576f5c47d85cedcb3441",
+  "sha256": "7f911cb5beffbe10bd6589eab891e7b06424d0e31977f894c818c00a40fa645b"
 }
