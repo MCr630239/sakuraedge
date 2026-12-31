@@ -1,11 +1,11 @@
 {
-  "version": "0.88.0",
-  "url": "https://aka.doubaocdn.com/s/8z0YjrU2yj",
-  "size": 16828969,
+  "version": "0.89.0",
+  "url": "https://aka.doubaocdn.com/s/L2UYBlzBRx",
+  "size": 16813600,
   "channel": "stable",
-  "notes": "0.88.0：工坊附魔编辑——新增「编辑附魔…」弹窗，在 8 个原版快捷项之外补 14 个 Blade Forge Arts 扩展附魔（霜寒 / 剧毒 / 吸血 / 雷击 / 摄魂 / 处刑 / 湮灭 / 狂战 / 凋零性 / 兽性 / 载器 / 收魂 / 凶刃 / 耀魂爆发，1–10 级循环）与任意自定义附魔 ID（命名空间:路径，最多 5 项，可 −/+/删除）；扩展 / 自定义附魔随 .ses / .bfp（新增 xench 行）/ .bfm.json / jar 导出并原样读回；全库体检自定义附魔改为提示，刀谱 / 悬停卡显示中文名；顺带补修信息弹层「关闭 / 开始使用」按钮点不动与长行右侧被裁。验证：编译通过，exe 3,125,248 B、md5 264fbb24339d8afd20d6d18743916ec4、sha256 1924cb34e1f5089ff34057dc5f7075f64bbc97604538f1de09560ed48148948a；Wine CLI 无扩展附魔夹具导出与 0.87 基线逐字节一致（OBJ 79f472fc...、PNG 3633b5d5...、jar 70f1087f...、.ses dbc45b26...、合并包 4,587,999 B e5ffb872...）；15 刀 ench15.ses 扩展 / 自定义附魔经 .ses/.bfp/.bfm.json/jar 往返保留，全库体检 0 错误 0 警告；GUI 实测 0.88 公告、编辑弹窗加减 / 非法 ID 拦截 / 回车添加 / 删除 / 保存落盘 xench 正常。",
+  "notes": "0.89.0：刀库「批量属性」附魔栏从 8 个原版扩到扩展 + 自定义附魔——支持 14 个 Blade Forge Arts 扩展附魔中文名或完整 ID（如 霜寒=3 / bladeforge_arts:frost_aspect=3）、任意自定义 命名空间:路径（如 mymod:frost=4，最多 5 项）与 1–10 级，填 none 清空；非法格式 / 非法 ID / 超过 5 项自定义均拦截并保留输入；当前刀同步左栏与「编辑附魔…」弹窗，非当前刀直接写 .ses 快照，不动撤销栈；批量结果随 .ses/.bfp/.bfm.json/单刀 jar/合并 jar 导出并原样读回。验证：编译通过，exe 3,128,832 B、md5 4f4c5124a7e25b0b5d8feda3c44c190e、sha256 fe185d57fcfa6feeb06a2db02c79a64aa8b40ac600f00b4c93876d13dca27f04；CLI 默认导出与 0.88 同参数逐字节一致（OBJ 79f472fc...、PNG 3633b5d5...、.ses dbc45b26...、multi15 合并包 4,587,999 B e5ffb872...）；GUI 实测批量写入 5 项混合附魔、none 清空、非法 ID / 自定义超 5 项拦截、当前刀回显、保存后 .bfp/.ses/jar 落地与 15 把全库体检 0 错误 0 警告。",
   "deltas": [],
-  "note": "0.88.0：工坊附魔编辑——14 个扩展附魔 + 任意自定义附魔 ID，全链路读写",
-  "md5": "aff24a3142a106e623f9b7091d9277a5",
-  "sha256": "df610e52bbce7e9aa512d58bcfad451375482497f270c6ffae4d812ab27eb9d1"
+  "note": "0.89.0：刀库批量属性支持扩展附魔与自定义附魔，全链路读写",
+  "md5": "a32fd62784908f2bcca2169c79770b71",
+  "sha256": "af0d58b4b2e7b128ca164d4d9f05fad1c0a7b7f0664f3cf862d48422d74e2731"
 }
