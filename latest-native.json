@@ -1,11 +1,11 @@
 {
-  "version": "0.89.0",
-  "url": "https://aka.doubaocdn.com/s/L2UYBlzBRx",
-  "size": 16813600,
+  "version": "0.90.0",
+  "url": "https://aka.doubaocdn.com/s/5eYnoSEQrF",
+  "size": 16833152,
   "channel": "stable",
-  "notes": "0.89.0：刀库「批量属性」附魔栏从 8 个原版扩到扩展 + 自定义附魔——支持 14 个 Blade Forge Arts 扩展附魔中文名或完整 ID（如 霜寒=3 / bladeforge_arts:frost_aspect=3）、任意自定义 命名空间:路径（如 mymod:frost=4，最多 5 项）与 1–10 级，填 none 清空；非法格式 / 非法 ID / 超过 5 项自定义均拦截并保留输入；当前刀同步左栏与「编辑附魔…」弹窗，非当前刀直接写 .ses 快照，不动撤销栈；批量结果随 .ses/.bfp/.bfm.json/单刀 jar/合并 jar 导出并原样读回。验证：编译通过，exe 3,128,832 B、md5 4f4c5124a7e25b0b5d8feda3c44c190e、sha256 fe185d57fcfa6feeb06a2db02c79a64aa8b40ac600f00b4c93876d13dca27f04；CLI 默认导出与 0.88 同参数逐字节一致（OBJ 79f472fc...、PNG 3633b5d5...、.ses dbc45b26...、multi15 合并包 4,587,999 B e5ffb872...）；GUI 实测批量写入 5 项混合附魔、none 清空、非法 ID / 自定义超 5 项拦截、当前刀回显、保存后 .bfp/.ses/jar 落地与 15 把全库体检 0 错误 0 警告。",
+  "notes": "0.90.0：全库体检补 UV 透明采样——按导出同一套 UV 变换（自动横向重复 / 翻转 V，整刀不吃 flipV）逐面在主贴图上做 21 点重心采样查 alpha，effect 组带随包自定义光壳时采样光壳；每把新增提示「UV 透明采样：N 面 · 全透明 K（x%）」，全通过时注明全部面采到非透明像素；部分面全透明给警告（列出占比与最多组），全部面全透明报错并让 --lib-audit-out 退出码 13；图标渲染同步改用同一套导出 UV 几何。验证：编译通过，exe 3,133,952 B、md5 abdc47d7ae268c92b34436229c4431f9、sha256 fa343d0239e2fbdaa39a79346309f6ab248339b4746f6d9065bd698ed626ebf7；CLI 15 刀基线 0 错误 0 警告，uvfull.ses 退出码 13 报全部 2660 面透明，uvtop.ses 1 警告 528 面 19.8% 透明（item_blade 最多），uvsmall.ses 0 警告；OBJ/PNG/.ses/.bfp/multi15 合并包与 0.89 基线逐字节一致；GUI 实测首跑公告 0.90.0 与工坊全库体检警告 / 错误弹层。",
   "deltas": [],
-  "note": "0.89.0：刀库批量属性支持扩展附魔与自定义附魔，全链路读写",
-  "md5": "a32fd62784908f2bcca2169c79770b71",
-  "sha256": "af0d58b4b2e7b128ca164d4d9f05fad1c0a7b7f0664f3cf862d48422d74e2731"
+  "note": "0.90.0：全库体检逐面 UV 透明采样（部分面告警 / 全部面报错）",
+  "md5": "335d30a5250d19d83176a61592786ee3",
+  "sha256": "8d339677b355771b7b3c32b5a12e9390302c7b6fd892e51b31f67df520160311"
 }
