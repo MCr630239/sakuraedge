@@ -1,11 +1,11 @@
 {
-  "version": "0.92.0",
-  "url": "https://aka.doubaocdn.com/s/ULXfGum1Xk",
-  "size": 16787360,
+  "version": "0.93.0",
+  "url": "https://aka.doubaocdn.com/s/7mQgsHFyLm",
+  "size": 16845420,
   "channel": "stable",
-  "notes": "0.92.0：工坊出包自动声明前置依赖。使用 bladeforge_arts:* 扩展附魔时，单刀 jar / 合并包的 META-INF/mods.toml 自动追加 [[dependencies.<模组ID>]] modId=bladeforge_arts、mandatory=true、versionRange=[1.0.0,)、ordering=AFTER、side=BOTH；包内 README.txt 写明需安装 Blade Forge Arts，自定义附魔列出 ID 并提示自行安装来源模组（不自动写强依赖）；出包体检 / 全库体检同步输出前置依赖与自定义附魔提示，普通包 mods.toml / README / jar 逐字节不变。验证：./build.sh 通过，exe 3,152,896 B、md5 620d921365c0e26b109c2a531f9936a1、sha256 917bfa825a255b4d4b5c047ffefcec60bdac58097d8e33a6f3a57fd9a54d3cd3；CLI project2 / multi15 导出与 0.91.0 逐字节一致，ench15 单刀 jar 304,063 B md5 75fcb12b328a4fca0544df3ef186e365、合并包 4,590,386 B md5 fd8ae47cec030aa4c9c28b65d823b23b 均含强制依赖与 README 说明且 unzip -t 通过，出包体检 / 全库体检 0 错误 0 警告；Wine GUI 首跑公告 0.92.0 正常。",
+  "notes": "0.93.0：工坊补齐刀身属性开关与快捷属性撤销。中栏新增「不可损坏」「颜色反转」两个切换按钮，分别写 properties.unbreakable / render.color_inverse，随 .ses / .bfp / .bfm.json / 单刀与合并 jar 原样往返，打开旧工程回显；居合技 / 持刀姿势 / 刀光色 / 剑型 / 配方类型 / S 材料 C 核心 / 击杀精炼耀魂门槛接入 Ctrl+Z / Ctrl+Y，状态栏回显当前值，材料未变或门槛到边界不占步。验证：./build.sh 通过，exe 3,155,456 B、md5 fab00de387c15a29eeb7cf4c1d39642b、sha256 093f5d5569b2059b3496d9d755e8173877e8ffb47347f460b6b26ae133279221；CLI project2 / multi15 / ench15 导出与 0.92.0 逐字节一致；Wine GUI 首跑公告 0.93.0，两开关点击高亮、Ctrl+Z 两步回退 / Ctrl+Y 两步重做、居合技点选与撤销、保存 project.bfp 含 unbreak=1 colorinv=1，CLI 再导出单刀 jar 含 render.color_inverse=true 与 properties.unbreakable=true，重新载入 out.ses 两按钮回显开启。",
   "deltas": [],
-  "note": "0.92.0：扩展附魔自动声明 bladeforge_arts 前置依赖，自定义附魔与体检同步提示",
-  "md5": "b8491ea4ad136ecda0efb2353e95a16e",
-  "sha256": "cd589bd5e5021dfab932f259e5ab916b86cd62c0da4e422b866783ceb9e65f5c"
+  "note": "0.93.0：工坊补不可损坏 / 颜色反转开关，快捷属性全部可撤销重做",
+  "md5": "c0651aa33a2c9479253a95a1afeddf06",
+  "sha256": "6bb4174cde1a2a61040bc9d64dd911ddcf72d51af713922230eee6a25815f6f9"
 }
