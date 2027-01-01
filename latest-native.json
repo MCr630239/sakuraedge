@@ -1,11 +1,11 @@
 {
-  "version": "0.91.0",
-  "url": "https://aka.doubaocdn.com/s/iXg6Ds7kDO",
-  "size": 16784825,
+  "version": "0.92.0",
+  "url": "https://aka.doubaocdn.com/s/ULXfGum1Xk",
+  "size": 16787360,
   "channel": "stable",
-  "notes": "0.91.0：工坊附魔编辑 / 快捷附魔 / 批量属性接入撤销重做（Ctrl+Z / Ctrl+Y）。编辑弹窗每次预设加减、自定义添加 / 调整 / 删除各压一步；左栏快捷附魔可撤销；刀库批量属性用整条刀库快照，撤销 / 重做同时回滚当前刀与所有非当前刀的攻击 / 耐久 / 居合技 / SE / 持刀 / 刀光色 / 剑型 / 附魔；历史面板显示步骤名，撤销后保留部件焦点 / 选中附加项 / 常用材料与原有撤销栈。并入 1-01 晨间修复：全库体检 effect 组未随包自定义光壳时不再按主贴图采样。验证：./build.sh 通过，exe 3,144,704 B、md5 5f170b1cd1113edcb3d2887182b46544、sha256 462435cdaff736b3f5d8771b0f0f89e16353a67f837ffea6f24855bf55665611；CLI 15 刀全库体检 0 错误 0 警告且导出 OBJ/PNG/jar/.ses/.bfp/合并包逐字节一致，fxisolate 0/0、uvfull 退出码 13；Wine GUI 实测附魔弹窗逐级撤销重做、快捷附魔撤销、两把刀批量属性应用/撤销/重做并保存导出核对无误，最终 0.91.0 首跑公告与弹窗 3↔4 撤销重做通过。",
+  "notes": "0.92.0：工坊出包自动声明前置依赖。使用 bladeforge_arts:* 扩展附魔时，单刀 jar / 合并包的 META-INF/mods.toml 自动追加 [[dependencies.<模组ID>]] modId=bladeforge_arts、mandatory=true、versionRange=[1.0.0,)、ordering=AFTER、side=BOTH；包内 README.txt 写明需安装 Blade Forge Arts，自定义附魔列出 ID 并提示自行安装来源模组（不自动写强依赖）；出包体检 / 全库体检同步输出前置依赖与自定义附魔提示，普通包 mods.toml / README / jar 逐字节不变。验证：./build.sh 通过，exe 3,152,896 B、md5 620d921365c0e26b109c2a531f9936a1、sha256 917bfa825a255b4d4b5c047ffefcec60bdac58097d8e33a6f3a57fd9a54d3cd3；CLI project2 / multi15 导出与 0.91.0 逐字节一致，ench15 单刀 jar 304,063 B md5 75fcb12b328a4fca0544df3ef186e365、合并包 4,590,386 B md5 fd8ae47cec030aa4c9c28b65d823b23b 均含强制依赖与 README 说明且 unzip -t 通过，出包体检 / 全库体检 0 错误 0 警告；Wine GUI 首跑公告 0.92.0 正常。",
   "deltas": [],
-  "note": "0.91.0：工坊附魔编辑 / 快捷附魔 / 批量属性接入撤销重做，并入晨间 effect UV 采样修复",
-  "md5": "545d6aed5ace0b28b7e4ea54e778c08b",
-  "sha256": "f4cfcc3837724a1fd084db6de4f7be9d4ed6359934307eb331bf26f01087e52b"
+  "note": "0.92.0：扩展附魔自动声明 bladeforge_arts 前置依赖，自定义附魔与体检同步提示",
+  "md5": "b8491ea4ad136ecda0efb2353e95a16e",
+  "sha256": "cd589bd5e5021dfab932f259e5ab916b86cd62c0da4e422b866783ceb9e65f5c"
 }
