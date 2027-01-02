@@ -1,11 +1,11 @@
 {
-  "version": "0.93.0",
-  "url": "https://aka.doubaocdn.com/s/7mQgsHFyLm",
-  "size": 16845420,
+  "version": "0.94.0",
+  "url": "https://aka.doubaocdn.com/s/oUsVwwSzht",
+  "size": 16858535,
   "channel": "stable",
-  "notes": "0.93.0：工坊补齐刀身属性开关与快捷属性撤销。中栏新增「不可损坏」「颜色反转」两个切换按钮，分别写 properties.unbreakable / render.color_inverse，随 .ses / .bfp / .bfm.json / 单刀与合并 jar 原样往返，打开旧工程回显；居合技 / 持刀姿势 / 刀光色 / 剑型 / 配方类型 / S 材料 C 核心 / 击杀精炼耀魂门槛接入 Ctrl+Z / Ctrl+Y，状态栏回显当前值，材料未变或门槛到边界不占步。验证：./build.sh 通过，exe 3,155,456 B、md5 fab00de387c15a29eeb7cf4c1d39642b、sha256 093f5d5569b2059b3496d9d755e8173877e8ffb47347f460b6b26ae133279221；CLI project2 / multi15 / ench15 导出与 0.92.0 逐字节一致；Wine GUI 首跑公告 0.93.0，两开关点击高亮、Ctrl+Z 两步回退 / Ctrl+Y 两步重做、居合技点选与撤销、保存 project.bfp 含 unbreak=1 colorinv=1，CLI 再导出单刀 jar 含 render.color_inverse=true 与 properties.unbreakable=true，重新载入 out.ses 两按钮回显开启。",
+  "notes": "0.94.0：工坊移植网页版预设——「奥义与刀光」右上新增「预设 / 套装…」，10 个奥义预设（烈焰斩 / 霜寒斩 / 雷光斩 / 剧毒斩 / 血吸斩 / 凋零斩 / 樱吹雪 / 虚空斩 / 疾风斩 / 巨力斩）一键写居合技 / 刀光色 / 妖刀 / 附魔，带 SE 的替换刀光 SE；8 套附魔套装（战斗 / 生存 / 满配 / 元素 / 刀魂 / 原版 SE 复刻 / 狂暴 / 诅咒）叠加保留其它附魔，同 ID 取较高等级；追加刀光 SE 凋零性；自定义附魔上限 5 → 8；全部套用进 Ctrl+Z / Ctrl+Y。并入 1-02 晨间 4 处修复：附属包取消 / Esc 回滚、最近打开单击生效、字段聚焦 Ctrl+Z/Y、送工坊显示刀名。",
   "deltas": [],
-  "note": "0.93.0：工坊补不可损坏 / 颜色反转开关，快捷属性全部可撤销重做",
-  "md5": "c0651aa33a2c9479253a95a1afeddf06",
-  "sha256": "6bb4174cde1a2a61040bc9d64dd911ddcf72d51af713922230eee6a25815f6f9"
+  "note": "0.94.0：工坊预设 / 附魔套装移植（奥义 10 个 + 套装 8 套 + 刀光 SE）+ 晨间修复",
+  "md5": "abe9d19ba9ccb3dbd0ae079dbf77bc0e",
+  "sha256": "df4db75d7729cc2be2200b02be9bff69a08fda4fc2ec468d39df2ea8c1b926d3"
 }
